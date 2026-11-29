@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-11-29 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 342
+Articles: 343
 
+- 2026-11-29 · [R&R Collapse and a Florida Estate Fight: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/rr-collapse-florida-estate-fight-lessons-miami-3pl.html): FreightWaves reports Huntington National Bank is contesting former R&R CEO Rich Francis' bankruptcy exemptions. Lessons for shippers using a Miami 3PL.
 - 2026-11-29 · [Golpes com IA na Black Friday: o que muda para quem usa 3PL em Miami](https://miamialliance3pl.com/blog/golpes-ia-black-friday-marcas-3pl-miami.html): A WLRN mostra como golpistas usam IA para copiar marcas na Black Friday. Veja o que isso significa para vendedores brasileiros que usam 3PL em Miami.
 - 2026-11-29 · [Aranceles y auge exportador de México: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/aranceles-automotriz-mexico-china-3pl-miami.html): Según FreightWaves, los aranceles golpean a las automotrices de Norteamérica y México eleva 30,2 % sus exportaciones en octubre. Claves para su 3PL en Miami.
 - 2026-11-28 · [Nvidia suspende servidores na Ásia: lições para quem usa 3PL em Miami](https://miamialliance3pl.com/blog/nvidia-servidores-asia-controle-exportacao-licoes-3pl-miami.html): Regras dos EUA para chips avançados alcançam o Sudeste Asiático e o Brasil, e a Nvidia suspende servidores. Lições para quem usa 3PL em Miami.

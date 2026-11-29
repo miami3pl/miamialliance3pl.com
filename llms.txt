@@ -72,6 +72,7 @@ Miami Alliance 3PL provides 3PL services in Miami from its warehouse at 8780 NW 
 
 Newest original articles from the Miami Alliance 3PL blog. Full index of every article: [https://miamialliance3pl.com/ai/articles.md](https://miamialliance3pl.com/ai/articles.md). RSS: [https://miamialliance3pl.com/feed.xml](https://miamialliance3pl.com/feed.xml).
 
+- [R&R Collapse and a Florida Estate Fight: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/rr-collapse-florida-estate-fight-lessons-miami-3pl.html): FreightWaves reports Huntington National Bank is contesting former R&R CEO Rich Francis' bankruptcy exemptions. Lessons for shippers using a Miami 3PL. (published 2026-11-29)
 - [Golpes com IA na Black Friday: o que muda para quem usa 3PL em Miami](https://miamialliance3pl.com/blog/golpes-ia-black-friday-marcas-3pl-miami.html): A WLRN mostra como golpistas usam IA para copiar marcas na Black Friday. Veja o que isso significa para vendedores brasileiros que usam 3PL em Miami. (published 2026-11-29)
 - [Aranceles y auge exportador de México: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/aranceles-automotriz-mexico-china-3pl-miami.html): Según FreightWaves, los aranceles golpean a las automotrices de Norteamérica y México eleva 30,2 % sus exportaciones en octubre. Claves para su 3PL en Miami. (published 2026-11-29)
 - [Nvidia suspende servidores na Ásia: lições para quem usa 3PL em Miami](https://miamialliance3pl.com/blog/nvidia-servidores-asia-controle-exportacao-licoes-3pl-miami.html): Regras dos EUA para chips avançados alcançam o Sudeste Asiático e o Brasil, e a Nvidia suspende servidores. Lições para quem usa 3PL em Miami. (published 2026-11-28)
@@ -83,7 +84,6 @@ Newest original articles from the Miami Alliance 3PL blog. Full index of every a
 - [Aço asiático avança apesar da tarifa de 50%: lições para 3PL em Miami](https://miamialliance3pl.com/blog/aco-asiatico-tarifas-eua-licoes-3pl-miami.html): Mesmo com tarifas de 50%, o aço asiático ganha espaço nos EUA. Veja o que a escassez e os prazos longos ensinam a quem importa e usa 3PL em Miami. (published 2026-11-26)
 - [Nuevos aranceles a China y la UE: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/aranceles-seccion-301-china-union-europea-3pl-miami.html): EE. UU. prepara aranceles de 20 % a China y 15 % a la UE bajo la Sección 301. Claves para importadores latinoamericanos que usan un 3PL en Miami. (published 2026-11-26)
 - [Shein Revenue Slides 6% on EU Fees: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/shein-eu-import-fees-local-inventory-miami-3pl.html): FreightWaves reports Shein revenue fell 6% as EU parcel fees hit Europe. What local fulfillment and delivery claims mean for Miami 3PL users. (published 2026-11-26)
-- [EUA preparam tarifas sobre China e UE: o que muda no 3PL em Miami](https://miamialliance3pl.com/blog/tarifas-secao-301-china-uniao-europeia-3pl-miami.html): Transport Topics informa que os EUA preparam tarifas da Seção 301 sobre China, UE e outras economias. Veja como planejar estoque e logística em Miami. (published 2026-11-25)
 
 <!-- latest-articles:end -->
 
