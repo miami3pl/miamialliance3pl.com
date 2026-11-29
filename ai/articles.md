@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-11-29 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 341
+Articles: 342
 
+- 2026-11-29 · [Golpes com IA na Black Friday: o que muda para quem usa 3PL em Miami](https://miamialliance3pl.com/blog/golpes-ia-black-friday-marcas-3pl-miami.html): A WLRN mostra como golpistas usam IA para copiar marcas na Black Friday. Veja o que isso significa para vendedores brasileiros que usam 3PL em Miami.
 - 2026-11-29 · [Aranceles y auge exportador de México: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/aranceles-automotriz-mexico-china-3pl-miami.html): Según FreightWaves, los aranceles golpean a las automotrices de Norteamérica y México eleva 30,2 % sus exportaciones en octubre. Claves para su 3PL en Miami.
 - 2026-11-28 · [Nvidia suspende servidores na Ásia: lições para quem usa 3PL em Miami](https://miamialliance3pl.com/blog/nvidia-servidores-asia-controle-exportacao-licoes-3pl-miami.html): Regras dos EUA para chips avançados alcançam o Sudeste Asiático e o Brasil, e a Nvidia suspende servidores. Lições para quem usa 3PL em Miami.
 - 2026-11-28 · [Aranceles por sobrecapacidad a China y la UE: impacto en su 3PL en Miami](https://miamialliance3pl.com/blog/aranceles-sobrecapacidad-china-ue-brasil-3pl-miami.html): Estados Unidos prepara aranceles por sobrecapacidad a China, la UE y otras economías. Qué revisar si importa por Miami y distribuye en Latinoamérica.
