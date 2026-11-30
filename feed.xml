@@ -6,8 +6,17 @@
     <atom:link href="https://miamialliance3pl.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and logistics news from Miami Alliance 3PL, a 3PL warehouse in Medley, Florida: 3PL services in Miami, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America trade.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:00:00 -0500</lastBuildDate>
     <generator>admin/site_index.py</generator>
+    <item>
+      <title>Warehouses Plan More AI Autonomy: Lessons for Miami 3PL Users</title>
+      <link>https://miamialliance3pl.com/blog/warehouse-ai-autonomy-survey-lessons-miami-3pl.html</link>
+      <guid isPermaLink="true">https://miamialliance3pl.com/blog/warehouse-ai-autonomy-survey-lessons-miami-3pl.html</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 -0500</pubDate>
+      <dc:creator>Miami Alliance 3PL</dc:creator>
+      <category>Technology</category>
+      <description>An MIT lab survey reported by Supply Chain Brain shows warehouses giving AI more decision authority. What it means for brands using a Miami 3PL.</description>
+    </item>
     <item>
       <title>R&amp;R Collapse and a Florida Estate Fight: Lessons for Miami 3PL Users</title>
       <link>https://miamialliance3pl.com/blog/rr-collapse-florida-estate-fight-lessons-miami-3pl.html</link>
@@ -448,15 +457,6 @@
       <dc:creator>Miami Alliance 3PL</dc:creator>
       <category>Tariffs &amp; Customs</category>
       <description>FreightWaves reports a threat to double tariffs on Mexican imports. Explore what the uncertainty means for Miami 3PL inventory and receiving plans.</description>
-    </item>
-    <item>
-      <title>Carga aérea digital exige mais integração com o 3PL em Miami</title>
-      <link>https://miamialliance3pl.com/blog/carga-aerea-digital-integracao-logistica-miami.html</link>
-      <guid isPermaLink="true">https://miamialliance3pl.com/blog/carga-aerea-digital-integracao-logistica-miami.html</guid>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 -0500</pubDate>
-      <dc:creator>Miami Alliance 3PL</dc:creator>
-      <category>Tecnologia</category>
-      <description>Investimentos de LATAM Cargo, Atlas Air e Changi mostram por que integrar documentos, transporte e recebimento merece atenção no seu 3PL em Miami.</description>
     </item>
   </channel>
 </rss>

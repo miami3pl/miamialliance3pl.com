@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-11-29 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-11-30 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 343
+Articles: 344
 
+- 2026-11-30 · [Warehouses Plan More AI Autonomy: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/warehouse-ai-autonomy-survey-lessons-miami-3pl.html): An MIT lab survey reported by Supply Chain Brain shows warehouses giving AI more decision authority. What it means for brands using a Miami 3PL.
 - 2026-11-29 · [R&R Collapse and a Florida Estate Fight: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/rr-collapse-florida-estate-fight-lessons-miami-3pl.html): FreightWaves reports Huntington National Bank is contesting former R&R CEO Rich Francis' bankruptcy exemptions. Lessons for shippers using a Miami 3PL.
 - 2026-11-29 · [Golpes com IA na Black Friday: o que muda para quem usa 3PL em Miami](https://miamialliance3pl.com/blog/golpes-ia-black-friday-marcas-3pl-miami.html): A WLRN mostra como golpistas usam IA para copiar marcas na Black Friday. Veja o que isso significa para vendedores brasileiros que usam 3PL em Miami.
 - 2026-11-29 · [Aranceles y auge exportador de México: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/aranceles-automotriz-mexico-china-3pl-miami.html): Según FreightWaves, los aranceles golpean a las automotrices de Norteamérica y México eleva 30,2 % sus exportaciones en octubre. Claves para su 3PL en Miami.
