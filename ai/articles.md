@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-11-30 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 345
+Articles: 346
 
+- 2026-11-30 · [Motoristas mais velhos e diesel alto: o que muda para 3PL em Miami](https://miamialliance3pl.com/blog/motoristas-envelhecem-diesel-seguro-caminhao-3pl-miami.html): TransUnion aponta motoristas de caminhão mais velhos e diesel alto como riscos ao seguro comercial. Veja o impacto para quem usa 3PL em Miami.
 - 2026-11-30 · [Fletes aéreos se disparan en Mumbai: lecciones para su 3PL en Miami](https://miamialliance3pl.com/blog/fletes-aereos-mumbai-cuellos-botella-3pl-miami.html): The Loadstar reporta alzas de al menos 20% en fletes aéreos desde Mumbai por el traslado de aeropuerto. Qué implica para quien usa 3PL en Miami.
 - 2026-11-30 · [Warehouses Plan More AI Autonomy: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/warehouse-ai-autonomy-survey-lessons-miami-3pl.html): An MIT lab survey reported by Supply Chain Brain shows warehouses giving AI more decision authority. What it means for brands using a Miami 3PL.
 - 2026-11-29 · [R&R Collapse and a Florida Estate Fight: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/rr-collapse-florida-estate-fight-lessons-miami-3pl.html): FreightWaves reports Huntington National Bank is contesting former R&R CEO Rich Francis' bankruptcy exemptions. Lessons for shippers using a Miami 3PL.

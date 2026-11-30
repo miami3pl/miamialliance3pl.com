@@ -72,6 +72,7 @@ Miami Alliance 3PL provides 3PL services in Miami from its warehouse at 8780 NW 
 
 Newest original articles from the Miami Alliance 3PL blog. Full index of every article: [https://miamialliance3pl.com/ai/articles.md](https://miamialliance3pl.com/ai/articles.md). RSS: [https://miamialliance3pl.com/feed.xml](https://miamialliance3pl.com/feed.xml).
 
+- [Motoristas mais velhos e diesel alto: o que muda para 3PL em Miami](https://miamialliance3pl.com/blog/motoristas-envelhecem-diesel-seguro-caminhao-3pl-miami.html): TransUnion aponta motoristas de caminhão mais velhos e diesel alto como riscos ao seguro comercial. Veja o impacto para quem usa 3PL em Miami. (published 2026-11-30)
 - [Fletes aéreos se disparan en Mumbai: lecciones para su 3PL en Miami](https://miamialliance3pl.com/blog/fletes-aereos-mumbai-cuellos-botella-3pl-miami.html): The Loadstar reporta alzas de al menos 20% en fletes aéreos desde Mumbai por el traslado de aeropuerto. Qué implica para quien usa 3PL en Miami. (published 2026-11-30)
 - [Warehouses Plan More AI Autonomy: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/warehouse-ai-autonomy-survey-lessons-miami-3pl.html): An MIT lab survey reported by Supply Chain Brain shows warehouses giving AI more decision authority. What it means for brands using a Miami 3PL. (published 2026-11-30)
 - [R&R Collapse and a Florida Estate Fight: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/rr-collapse-florida-estate-fight-lessons-miami-3pl.html): FreightWaves reports Huntington National Bank is contesting former R&R CEO Rich Francis' bankruptcy exemptions. Lessons for shippers using a Miami 3PL. (published 2026-11-29)
@@ -83,7 +84,6 @@ Newest original articles from the Miami Alliance 3PL blog. Full index of every a
 - [Frete de contêiner sobe na Europa e cai nos EUA: lições para 3PL em Miami](https://miamialliance3pl.com/blog/frete-conteiner-europa-eua-sobretaxas-pico-3pl-miami.html): Sobretaxas de pico elevam o frete Ásia-Europa em dezembro, enquanto o spot para os EUA cai. Veja o que isso muda para quem usa 3PL em Miami. (published 2026-11-27)
 - [Carguero de FedEx se sale de la pista en Miami: claves para su 3PL](https://miamialliance3pl.com/blog/carguero-fedex-sale-pista-miami-claves-3pl.html): Un MD-11 de FedEx se salió de la pista en el aeropuerto de Miami y la FAA detuvo los vuelos. Qué implica para quien usa servicios 3PL en Miami. (published 2026-11-27)
 - [Ecommerce Air Hubs Lose Freighter Capacity: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/ecommerce-air-hubs-freighter-capacity-miami-3pl.html): The Loadstar reports freighter capacity into Europe fell 15% as air rates climb. What tighter air cargo means for sellers planning inventory with a Miami 3PL. (published 2026-11-27)
-- [Aço asiático avança apesar da tarifa de 50%: lições para 3PL em Miami](https://miamialliance3pl.com/blog/aco-asiatico-tarifas-eua-licoes-3pl-miami.html): Mesmo com tarifas de 50%, o aço asiático ganha espaço nos EUA. Veja o que a escassez e os prazos longos ensinam a quem importa e usa 3PL em Miami. (published 2026-11-26)
 
 <!-- latest-articles:end -->
 
