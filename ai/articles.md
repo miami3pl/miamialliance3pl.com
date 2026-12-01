@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-11-30 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-01 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 346
+Articles: 347
 
+- 2026-12-01 · [Amazon Holiday Deals Under Scrutiny: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/amazon-holiday-deals-no-savings-report-miami-3pl.html): A think tank says nearly a third of Amazon holiday deals it reviewed offered no real savings. What it means for sellers using 3PL services in Miami.
 - 2026-11-30 · [Motoristas mais velhos e diesel alto: o que muda para 3PL em Miami](https://miamialliance3pl.com/blog/motoristas-envelhecem-diesel-seguro-caminhao-3pl-miami.html): TransUnion aponta motoristas de caminhão mais velhos e diesel alto como riscos ao seguro comercial. Veja o impacto para quem usa 3PL em Miami.
 - 2026-11-30 · [Fletes aéreos se disparan en Mumbai: lecciones para su 3PL en Miami](https://miamialliance3pl.com/blog/fletes-aereos-mumbai-cuellos-botella-3pl-miami.html): The Loadstar reporta alzas de al menos 20% en fletes aéreos desde Mumbai por el traslado de aeropuerto. Qué implica para quien usa 3PL en Miami.
 - 2026-11-30 · [Warehouses Plan More AI Autonomy: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/warehouse-ai-autonomy-survey-lessons-miami-3pl.html): An MIT lab survey reported by Supply Chain Brain shows warehouses giving AI more decision authority. What it means for brands using a Miami 3PL.
