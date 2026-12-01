@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-01 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 348
+Articles: 349
 
+- 2026-12-01 · [Nairóbi ganha carga aérea com novas rotas: lições para 3PL em Miami](https://miamialliance3pl.com/blog/nairobi-carga-aerea-novas-rotas-licoes-3pl-miami.html): Kenya Airways e DHL Express relatam ao The Loadstar mais carga aérea ligada ao Quênia. Veja o que novas rotas mudam para quem usa 3PL em Miami.
 - 2026-12-01 · [Brasil y Venezuela negocian nuevo acuerdo: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/brasil-venezuela-acuerdo-comercial-3pl-miami.html): Brasil y Venezuela retoman la negociación de un acuerdo comercial, según MercoPress. Qué implica para importadores y exportadores que usan un 3PL en Miami.
 - 2026-12-01 · [Amazon Holiday Deals Under Scrutiny: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/amazon-holiday-deals-no-savings-report-miami-3pl.html): A think tank says nearly a third of Amazon holiday deals it reviewed offered no real savings. What it means for sellers using 3PL services in Miami.
 - 2026-11-30 · [Motoristas mais velhos e diesel alto: o que muda para 3PL em Miami](https://miamialliance3pl.com/blog/motoristas-envelhecem-diesel-seguro-caminhao-3pl-miami.html): TransUnion aponta motoristas de caminhão mais velhos e diesel alto como riscos ao seguro comercial. Veja o impacto para quem usa 3PL em Miami.
