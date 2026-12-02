@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-02 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 350
+Articles: 351
 
+- 2026-12-02 · [El Niño golpea a los perecederos de LatAm: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/el-nino-perecederos-latam-carga-maritima-3pl-miami.html): El Niño, Ezeiza, Guarulhos y nuevos aranceles a Brasil presionan a los exportadores de LatAm. Qué implica para quienes usan servicios 3PL en Miami.
 - 2026-12-02 · [Late ISF Filings Risk $5,000 Claims: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/late-isf-penalties-customs-enforcement-miami-3pl.html): FreightWaves reports importers face $5,000 per late ISF filing as CBP enforcement tightens. What it means for businesses using 3PL services in Miami.
 - 2026-12-01 · [Nairóbi ganha carga aérea com novas rotas: lições para 3PL em Miami](https://miamialliance3pl.com/blog/nairobi-carga-aerea-novas-rotas-licoes-3pl-miami.html): Kenya Airways e DHL Express relatam ao The Loadstar mais carga aérea ligada ao Quênia. Veja o que novas rotas mudam para quem usa 3PL em Miami.
 - 2026-12-01 · [Brasil y Venezuela negocian nuevo acuerdo: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/brasil-venezuela-acuerdo-comercial-3pl-miami.html): Brasil y Venezuela retoman la negociación de un acuerdo comercial, según MercoPress. Qué implica para importadores y exportadores que usan un 3PL en Miami.
