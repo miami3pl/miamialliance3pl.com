@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-02 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 351
+Articles: 352
 
+- 2026-12-02 · [Novas tarifas podem antecipar importações: o que muda no 3PL em Miami](https://miamialliance3pl.com/blog/novas-tarifas-frontloading-importacoes-3pl-miami.html): Freightos aponta que tarifas da Seção 301 podem gerar nova onda de frontloading antes do Ano Novo Lunar. Veja o que isso muda para quem usa 3PL em Miami.
 - 2026-12-02 · [El Niño golpea a los perecederos de LatAm: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/el-nino-perecederos-latam-carga-maritima-3pl-miami.html): El Niño, Ezeiza, Guarulhos y nuevos aranceles a Brasil presionan a los exportadores de LatAm. Qué implica para quienes usan servicios 3PL en Miami.
 - 2026-12-02 · [Late ISF Filings Risk $5,000 Claims: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/late-isf-penalties-customs-enforcement-miami-3pl.html): FreightWaves reports importers face $5,000 per late ISF filing as CBP enforcement tightens. What it means for businesses using 3PL services in Miami.
 - 2026-12-01 · [Nairóbi ganha carga aérea com novas rotas: lições para 3PL em Miami](https://miamialliance3pl.com/blog/nairobi-carga-aerea-novas-rotas-licoes-3pl-miami.html): Kenya Airways e DHL Express relatam ao The Loadstar mais carga aérea ligada ao Quênia. Veja o que novas rotas mudam para quem usa 3PL em Miami.
