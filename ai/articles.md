@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-01 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-02 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 349
+Articles: 350
 
+- 2026-12-02 · [Late ISF Filings Risk $5,000 Claims: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/late-isf-penalties-customs-enforcement-miami-3pl.html): FreightWaves reports importers face $5,000 per late ISF filing as CBP enforcement tightens. What it means for businesses using 3PL services in Miami.
 - 2026-12-01 · [Nairóbi ganha carga aérea com novas rotas: lições para 3PL em Miami](https://miamialliance3pl.com/blog/nairobi-carga-aerea-novas-rotas-licoes-3pl-miami.html): Kenya Airways e DHL Express relatam ao The Loadstar mais carga aérea ligada ao Quênia. Veja o que novas rotas mudam para quem usa 3PL em Miami.
 - 2026-12-01 · [Brasil y Venezuela negocian nuevo acuerdo: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/brasil-venezuela-acuerdo-comercial-3pl-miami.html): Brasil y Venezuela retoman la negociación de un acuerdo comercial, según MercoPress. Qué implica para importadores y exportadores que usan un 3PL en Miami.
 - 2026-12-01 · [Amazon Holiday Deals Under Scrutiny: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/amazon-holiday-deals-no-savings-report-miami-3pl.html): A think tank says nearly a third of Amazon holiday deals it reviewed offered no real savings. What it means for sellers using 3PL services in Miami.
