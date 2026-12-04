@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-04 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 357
+Articles: 358
 
+- 2026-12-04 · [Controle de exportação dos EUA inclui o Brasil: lições para 3PL em Miami](https://miamialliance3pl.com/blog/controle-exportacao-eua-brasil-carga-aerea-3pl-miami.html): A nova regra dos EUA para produtos de computação avançada inclui o Brasil e pressiona a carga aérea. Veja o que muda para quem usa 3PL em Miami.
 - 2026-12-04 · [Exportaciones del Mercosur a la UE suben 27%: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/acuerdo-ue-mercosur-exportaciones-3pl-miami.html): Según el comisario de Comercio de la UE, las exportaciones del Mercosur a Europa subieron 27%. Qué implica para empresas que usan un 3PL en Miami.
 - 2026-12-04 · [Amazon Extends 3.5% Surcharge as Parcel Costs Rise: Lessons for Miami 3PL](https://miamialliance3pl.com/blog/amazon-fuel-surcharge-parcel-costs-lessons-miami-3pl.html): Amazon extends a 3.5% surcharge and FedEx and UPS raise rates 5.9%. What rising parcel costs mean for sellers using 3PL services in Miami.
 - 2026-12-03 · [Importações de cobre dos EUA despencam: lições para 3PL em Miami](https://miamialliance3pl.com/blog/importacoes-cobre-eua-despencam-licoes-3pl-miami.html): Importações de cobre refinado dos EUA caíram quase pela metade em novembro, segundo a Transport Topics. Veja o que a mudança ensina a quem usa 3PL em Miami.

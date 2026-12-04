@@ -72,6 +72,7 @@ Miami Alliance 3PL provides 3PL services in Miami from its warehouse at 8780 NW 
 
 Newest original articles from the Miami Alliance 3PL blog. Full index of every article: [https://miamialliance3pl.com/ai/articles.md](https://miamialliance3pl.com/ai/articles.md). RSS: [https://miamialliance3pl.com/feed.xml](https://miamialliance3pl.com/feed.xml).
 
+- [Controle de exportação dos EUA inclui o Brasil: lições para 3PL em Miami](https://miamialliance3pl.com/blog/controle-exportacao-eua-brasil-carga-aerea-3pl-miami.html): A nova regra dos EUA para produtos de computação avançada inclui o Brasil e pressiona a carga aérea. Veja o que muda para quem usa 3PL em Miami. (published 2026-12-04)
 - [Exportaciones del Mercosur a la UE suben 27%: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/acuerdo-ue-mercosur-exportaciones-3pl-miami.html): Según el comisario de Comercio de la UE, las exportaciones del Mercosur a Europa subieron 27%. Qué implica para empresas que usan un 3PL en Miami. (published 2026-12-04)
 - [Amazon Extends 3.5% Surcharge as Parcel Costs Rise: Lessons for Miami 3PL](https://miamialliance3pl.com/blog/amazon-fuel-surcharge-parcel-costs-lessons-miami-3pl.html): Amazon extends a 3.5% surcharge and FedEx and UPS raise rates 5.9%. What rising parcel costs mean for sellers using 3PL services in Miami. (published 2026-12-04)
 - [Importações de cobre dos EUA despencam: lições para 3PL em Miami](https://miamialliance3pl.com/blog/importacoes-cobre-eua-despencam-licoes-3pl-miami.html): Importações de cobre refinado dos EUA caíram quase pela metade em novembro, segundo a Transport Topics. Veja o que a mudança ensina a quem usa 3PL em Miami. (published 2026-12-03)
@@ -83,7 +84,6 @@ Newest original articles from the Miami Alliance 3PL blog. Full index of every a
 - [Nairóbi ganha carga aérea com novas rotas: lições para 3PL em Miami](https://miamialliance3pl.com/blog/nairobi-carga-aerea-novas-rotas-licoes-3pl-miami.html): Kenya Airways e DHL Express relatam ao The Loadstar mais carga aérea ligada ao Quênia. Veja o que novas rotas mudam para quem usa 3PL em Miami. (published 2026-12-01)
 - [Brasil y Venezuela negocian nuevo acuerdo: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/brasil-venezuela-acuerdo-comercial-3pl-miami.html): Brasil y Venezuela retoman la negociación de un acuerdo comercial, según MercoPress. Qué implica para importadores y exportadores que usan un 3PL en Miami. (published 2026-12-01)
 - [Amazon Holiday Deals Under Scrutiny: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/amazon-holiday-deals-no-savings-report-miami-3pl.html): A think tank says nearly a third of Amazon holiday deals it reviewed offered no real savings. What it means for sellers using 3PL services in Miami. (published 2026-12-01)
-- [Motoristas mais velhos e diesel alto: o que muda para 3PL em Miami](https://miamialliance3pl.com/blog/motoristas-envelhecem-diesel-seguro-caminhao-3pl-miami.html): TransUnion aponta motoristas de caminhão mais velhos e diesel alto como riscos ao seguro comercial. Veja o impacto para quem usa 3PL em Miami. (published 2026-11-30)
 
 <!-- latest-articles:end -->
 
