@@ -6,8 +6,17 @@
     <atom:link href="https://miamialliance3pl.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and logistics news from Miami Alliance 3PL, a 3PL warehouse in Medley, Florida: 3PL services in Miami, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America trade.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 -0500</lastBuildDate>
     <generator>admin/site_index.py</generator>
+    <item>
+      <title>Amazon Extends 3.5% Surcharge as Parcel Costs Rise: Lessons for Miami 3PL</title>
+      <link>https://miamialliance3pl.com/blog/amazon-fuel-surcharge-parcel-costs-lessons-miami-3pl.html</link>
+      <guid isPermaLink="true">https://miamialliance3pl.com/blog/amazon-fuel-surcharge-parcel-costs-lessons-miami-3pl.html</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 -0500</pubDate>
+      <dc:creator>Miami Alliance 3PL</dc:creator>
+      <category>E-Commerce</category>
+      <description>Amazon extends a 3.5% surcharge and FedEx and UPS raise rates 5.9%. What rising parcel costs mean for sellers using 3PL services in Miami.</description>
+    </item>
     <item>
       <title>Importações de cobre dos EUA despencam: lições para 3PL em Miami</title>
       <link>https://miamialliance3pl.com/blog/importacoes-cobre-eua-despencam-licoes-3pl-miami.html</link>
@@ -448,15 +457,6 @@
       <dc:creator>Miami Alliance 3PL</dc:creator>
       <category>Carga</category>
       <description>Un carguero 767 de UPS quedó fuera de servicio tras un choque en el aeropuerto de Miami en plena temporada alta. Qué implica para quien usa un 3PL en Miami.</description>
-    </item>
-    <item>
-      <title>Petróleo volta ao excedente: o que muda para quem usa 3PL em Miami</title>
-      <link>https://miamialliance3pl.com/blog/petroleo-excedente-golfo-planejamento-3pl-miami.html</link>
-      <guid isPermaLink="true">https://miamialliance3pl.com/blog/petroleo-excedente-golfo-planejamento-3pl-miami.html</guid>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 -0500</pubDate>
-      <dc:creator>Miami Alliance 3PL</dc:creator>
-      <category>Cadeia de suprimentos</category>
-      <description>A AIE prevê excedente no mercado de petróleo com a retomada das exportações do Golfo. Veja o que isso indica para frete, diesel e estoque em Miami.</description>
     </item>
   </channel>
 </rss>

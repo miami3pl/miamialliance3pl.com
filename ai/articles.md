@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-03 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-04 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 355
+Articles: 356
 
+- 2026-12-04 · [Amazon Extends 3.5% Surcharge as Parcel Costs Rise: Lessons for Miami 3PL](https://miamialliance3pl.com/blog/amazon-fuel-surcharge-parcel-costs-lessons-miami-3pl.html): Amazon extends a 3.5% surcharge and FedEx and UPS raise rates 5.9%. What rising parcel costs mean for sellers using 3PL services in Miami.
 - 2026-12-03 · [Importações de cobre dos EUA despencam: lições para 3PL em Miami](https://miamialliance3pl.com/blog/importacoes-cobre-eua-despencam-licoes-3pl-miami.html): Importações de cobre refinado dos EUA caíram quase pela metade em novembro, segundo a Transport Topics. Veja o que a mudança ensina a quem usa 3PL em Miami.
 - 2026-12-03 · [Aranceles a China y carrera transpacífica: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/aranceles-china-carrera-transpacifica-importaciones-anticipadas-3pl-miami.html): FreightWaves: nuevos aranceles de EE. UU. a China podrían provocar otra carrera transpacífica de importaciones. Claves para empresas con 3PL en Miami.
 - 2026-12-03 · [Flexe Spot Warehousing Index Joins SONAR: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/flexe-spot-warehousing-index-sonar-lessons-miami-3pl.html): FreightWaves reports the Flexe Spot Warehousing Index is live on SONAR. What a warehousing price benchmark means for businesses using a Miami 3PL.
