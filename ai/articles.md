@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-04 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-05 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 358
+Articles: 359
 
+- 2026-12-05 · [Free Shipping Matters to 85% of Shoppers: Lessons for Miami 3PL](https://miamialliance3pl.com/blog/free-shipping-prime-expectations-survey-lessons-miami-3pl.html): A Digital Commerce 360 survey of 1,042 U.S. online shoppers shows how free shipping and Prime shape expectations, and what it means for Miami 3PL users.
 - 2026-12-04 · [Controle de exportação dos EUA inclui o Brasil: lições para 3PL em Miami](https://miamialliance3pl.com/blog/controle-exportacao-eua-brasil-carga-aerea-3pl-miami.html): A nova regra dos EUA para produtos de computação avançada inclui o Brasil e pressiona a carga aérea. Veja o que muda para quem usa 3PL em Miami.
 - 2026-12-04 · [Exportaciones del Mercosur a la UE suben 27%: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/acuerdo-ue-mercosur-exportaciones-3pl-miami.html): Según el comisario de Comercio de la UE, las exportaciones del Mercosur a Europa subieron 27%. Qué implica para empresas que usan un 3PL en Miami.
 - 2026-12-04 · [Amazon Extends 3.5% Surcharge as Parcel Costs Rise: Lessons for Miami 3PL](https://miamialliance3pl.com/blog/amazon-fuel-surcharge-parcel-costs-lessons-miami-3pl.html): Amazon extends a 3.5% surcharge and FedEx and UPS raise rates 5.9%. What rising parcel costs mean for sellers using 3PL services in Miami.
