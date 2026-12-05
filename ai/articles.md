@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-05 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 360
+Articles: 361
 
+- 2026-12-05 · [Amazon prepara drones na Austrália: lições para quem usa 3PL em Miami](https://miamialliance3pl.com/blog/amazon-drones-australia-entrega-rapida-licoes-3pl-miami.html): A Amazon prepara entregas por drone na Austrália, segundo a FreightWaves. Veja o que a corrida por velocidade muda para quem vende nos EUA com 3PL em Miami.
 - 2026-12-05 · [ATSG suma cargueros Miami-Latinoamérica: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/atsg-cargueros-miami-latinoamerica-claves-3pl-miami.html): FreightWaves informó que una aerolínea de ATSG volará dos Boeing 767-300 de carga desde Miami a Latinoamérica. Qué implica para su 3PL.
 - 2026-12-05 · [Free Shipping Matters to 85% of Shoppers: Lessons for Miami 3PL](https://miamialliance3pl.com/blog/free-shipping-prime-expectations-survey-lessons-miami-3pl.html): A Digital Commerce 360 survey of 1,042 U.S. online shoppers shows how free shipping and Prime shape expectations, and what it means for Miami 3PL users.
 - 2026-12-04 · [Controle de exportação dos EUA inclui o Brasil: lições para 3PL em Miami](https://miamialliance3pl.com/blog/controle-exportacao-eua-brasil-carga-aerea-3pl-miami.html): A nova regra dos EUA para produtos de computação avançada inclui o Brasil e pressiona a carga aérea. Veja o que muda para quem usa 3PL em Miami.
