@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-07 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 363
+Articles: 364
 
+- 2026-12-07 · [Vendedores da Temu reforçam equipes no Natal: lições para 3PL em Miami](https://miamialliance3pl.com/blog/vendedores-temu-contratam-natal-licoes-3pl-miami.html): Pequenos vendedores da Temu nos EUA contratam equipe de armazém e embalagem para as festas. Veja as lições para quem usa 3PL em Miami.
 - 2026-12-07 · [Aduana binacional EE. UU.-México: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/aduana-binacional-eeuu-mexico-muro-digital-3pl-miami.html): FreightWaves reporta la propuesta de una aduana binacional EE. UU.-México y las revisiones anuales del T-MEC. Claves para quien usa servicios 3PL en Miami.
 - 2026-12-07 · [NIMBY Pushback Puts UK Warehouse at Risk: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/nimby-pushback-uk-warehouse-truck-license-lessons-miami-3pl.html): A UK traffic commissioner denied Whistl a full truck license at an e-commerce warehouse. What site risk, truck access and hours mean for 3PL services in Miami.
 - 2026-12-05 · [Amazon prepara drones na Austrália: lições para quem usa 3PL em Miami](https://miamialliance3pl.com/blog/amazon-drones-australia-entrega-rapida-licoes-3pl-miami.html): A Amazon prepara entregas por drone na Austrália, segundo a FreightWaves. Veja o que a corrida por velocidade muda para quem vende nos EUA com 3PL em Miami.
