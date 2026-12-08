@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-08 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 366
+Articles: 367
 
+- 2026-12-08 · [IA move estoque sem aval humano em armazéns: lições para 3PL em Miami](https://miamialliance3pl.com/blog/agentes-ia-estoque-armazem-sem-aval-humano-3pl-miami.html): Pesquisa do MIT e da Mecalux mostra agentes de IA movendo estoque sem aprovação humana. Veja o que perguntar ao seu provedor de serviços de 3PL em Miami.
 - 2026-12-08 · [Congestión en Guarulhos desvía carga aérea: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/congestion-guarulhos-carga-aerea-desvios-3pl-miami.html): Guarulhos suspendió llegadas de carga aérea internacional y Viracopos se saturó. Qué implica para importadores y vendedores que usan 3PL en Miami.
 - 2026-12-08 · [CBP Plans Tighter Importer of Record Rules: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/cbp-importer-of-record-rules-foreign-sellers-miami-3pl.html): CBP is racing to tighten rules for foreign importers of record, and industry groups push back. What it means for sellers using 3PL services in Miami.
 - 2026-12-07 · [Vendedores da Temu reforçam equipes no Natal: lições para 3PL em Miami](https://miamialliance3pl.com/blog/vendedores-temu-contratam-natal-licoes-3pl-miami.html): Pequenos vendedores da Temu nos EUA contratam equipe de armazém e embalagem para as festas. Veja as lições para quem usa 3PL em Miami.
