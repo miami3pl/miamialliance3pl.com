@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-07 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-08 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 364
+Articles: 365
 
+- 2026-12-08 · [CBP Plans Tighter Importer of Record Rules: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/cbp-importer-of-record-rules-foreign-sellers-miami-3pl.html): CBP is racing to tighten rules for foreign importers of record, and industry groups push back. What it means for sellers using 3PL services in Miami.
 - 2026-12-07 · [Vendedores da Temu reforçam equipes no Natal: lições para 3PL em Miami](https://miamialliance3pl.com/blog/vendedores-temu-contratam-natal-licoes-3pl-miami.html): Pequenos vendedores da Temu nos EUA contratam equipe de armazém e embalagem para as festas. Veja as lições para quem usa 3PL em Miami.
 - 2026-12-07 · [Aduana binacional EE. UU.-México: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/aduana-binacional-eeuu-mexico-muro-digital-3pl-miami.html): FreightWaves reporta la propuesta de una aduana binacional EE. UU.-México y las revisiones anuales del T-MEC. Claves para quien usa servicios 3PL en Miami.
 - 2026-12-07 · [NIMBY Pushback Puts UK Warehouse at Risk: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/nimby-pushback-uk-warehouse-truck-license-lessons-miami-3pl.html): A UK traffic commissioner denied Whistl a full truck license at an e-commerce warehouse. What site risk, truck access and hours mean for 3PL services in Miami.
