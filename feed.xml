@@ -6,8 +6,17 @@
     <atom:link href="https://miamialliance3pl.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and logistics news from Miami Alliance 3PL, a 3PL warehouse in Medley, Florida: 3PL services in Miami, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America trade.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:00:00 -0500</lastBuildDate>
     <generator>admin/site_index.py</generator>
+    <item>
+      <title>Importers Urged to Add Exit Clauses Before New Tariffs: Miami 3PL Lessons</title>
+      <link>https://miamialliance3pl.com/blog/importers-exit-clauses-section-301-tariffs-miami-3pl.html</link>
+      <guid isPermaLink="true">https://miamialliance3pl.com/blog/importers-exit-clauses-section-301-tariffs-miami-3pl.html</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 -0500</pubDate>
+      <dc:creator>Miami Alliance 3PL</dc:creator>
+      <category>Tariffs &amp; Customs</category>
+      <description>The Loadstar reports importers are urged to add exit clauses as Section 301 tariffs loom. What it means for businesses that use 3PL services in Miami.</description>
+    </item>
     <item>
       <title>IA move estoque sem aval humano em armazéns: lições para 3PL em Miami</title>
       <link>https://miamialliance3pl.com/blog/agentes-ia-estoque-armazem-sem-aval-humano-3pl-miami.html</link>
@@ -448,15 +457,6 @@
       <dc:creator>Miami Alliance 3PL</dc:creator>
       <category>Comercio con Latinoamérica</category>
       <description>El comisario europeo Christophe Hansen espera que México ratifique el acuerdo con la UE este año: qué implica para quien usa un 3PL en Miami.</description>
-    </item>
-    <item>
-      <title>Holiday Truckload Rejections Near 14%: Planning for Miami 3PL Users</title>
-      <link>https://miamialliance3pl.com/blog/holiday-truckload-tender-rejections-miami-3pl-planning.html</link>
-      <guid isPermaLink="true">https://miamialliance3pl.com/blog/holiday-truckload-tender-rejections-miami-3pl-planning.html</guid>
-      <pubDate>Sat, 21 Nov 2026 08:00:00 -0500</pubDate>
-      <dc:creator>Miami Alliance 3PL</dc:creator>
-      <category>Freight</category>
-      <description>FreightWaves reports truckload tender rejections toward 13% before Thanksgiving, with roughly 14% forecast. What it means for Miami 3PL users.</description>
     </item>
   </channel>
 </rss>

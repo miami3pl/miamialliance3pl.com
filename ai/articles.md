@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-08 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-09 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 367
+Articles: 368
 
+- 2026-12-09 · [Importers Urged to Add Exit Clauses Before New Tariffs: Miami 3PL Lessons](https://miamialliance3pl.com/blog/importers-exit-clauses-section-301-tariffs-miami-3pl.html): The Loadstar reports importers are urged to add exit clauses as Section 301 tariffs loom. What it means for businesses that use 3PL services in Miami.
 - 2026-12-08 · [IA move estoque sem aval humano em armazéns: lições para 3PL em Miami](https://miamialliance3pl.com/blog/agentes-ia-estoque-armazem-sem-aval-humano-3pl-miami.html): Pesquisa do MIT e da Mecalux mostra agentes de IA movendo estoque sem aprovação humana. Veja o que perguntar ao seu provedor de serviços de 3PL em Miami.
 - 2026-12-08 · [Congestión en Guarulhos desvía carga aérea: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/congestion-guarulhos-carga-aerea-desvios-3pl-miami.html): Guarulhos suspendió llegadas de carga aérea internacional y Viracopos se saturó. Qué implica para importadores y vendedores que usan 3PL en Miami.
 - 2026-12-08 · [CBP Plans Tighter Importer of Record Rules: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/cbp-importer-of-record-rules-foreign-sellers-miami-3pl.html): CBP is racing to tighten rules for foreign importers of record, and industry groups push back. What it means for sellers using 3PL services in Miami.
