@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-09 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 369
+Articles: 370
 
+- 2026-12-09 · [Déficit dos EUA sobe 15% com tecnologia: lições para 3PL em Miami](https://miamialliance3pl.com/blog/deficit-comercial-eua-importacoes-tecnologia-licoes-3pl-miami.html): Transport Topics: o déficit comercial dos EUA subiu 15% em outubro, puxado por tecnologia. Veja o que muda para quem importa, exporta e usa 3PL em Miami.
 - 2026-12-09 · [Ikea despacha pedidos online desde tiendas: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/ikea-tiendas-despacho-pedidos-online-claves-3pl-miami.html): Ikea despacha pedidos en línea desde 25 tiendas en 10 países, según Digital Commerce 360. Lecciones sobre pedidos completos para quien usa un 3PL en Miami.
 - 2026-12-09 · [Importers Urged to Add Exit Clauses Before New Tariffs: Miami 3PL Lessons](https://miamialliance3pl.com/blog/importers-exit-clauses-section-301-tariffs-miami-3pl.html): The Loadstar reports importers are urged to add exit clauses as Section 301 tariffs loom. What it means for businesses that use 3PL services in Miami.
 - 2026-12-08 · [IA move estoque sem aval humano em armazéns: lições para 3PL em Miami](https://miamialliance3pl.com/blog/agentes-ia-estoque-armazem-sem-aval-humano-3pl-miami.html): Pesquisa do MIT e da Mecalux mostra agentes de IA movendo estoque sem aprovação humana. Veja o que perguntar ao seu provedor de serviços de 3PL em Miami.
