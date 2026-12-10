@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-10 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 371
+Articles: 372
 
+- 2026-12-10 · [CBP lanza verificación biométrica de salida: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/cbp-verificacion-biometrica-salida-cabotaje-3pl-miami.html): Transport Topics informa que CBP sumó una función biométrica de salida en CBP Link. Qué implica el cabotaje para importadores y usuarios de 3PL en Miami.
 - 2026-12-10 · [Guarulhos Cargo Curbs Swamp Viracopos: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/guarulhos-cargo-curbs-viracopos-brazil-airfreight-miami-3pl.html): Guarulhos cargo curbs pushed Viracopos to crisis and lifted Brazil airfreight rates, The Loadstar reported. Lessons for businesses using a Miami 3PL.
 - 2026-12-09 · [Déficit dos EUA sobe 15% com tecnologia: lições para 3PL em Miami](https://miamialliance3pl.com/blog/deficit-comercial-eua-importacoes-tecnologia-licoes-3pl-miami.html): Transport Topics: o déficit comercial dos EUA subiu 15% em outubro, puxado por tecnologia. Veja o que muda para quem importa, exporta e usa 3PL em Miami.
 - 2026-12-09 · [Ikea despacha pedidos online desde tiendas: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/ikea-tiendas-despacho-pedidos-online-claves-3pl-miami.html): Ikea despacha pedidos en línea desde 25 tiendas en 10 países, según Digital Commerce 360. Lecciones sobre pedidos completos para quien usa un 3PL en Miami.
