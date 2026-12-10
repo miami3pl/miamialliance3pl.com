@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-09 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-10 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 370
+Articles: 371
 
+- 2026-12-10 · [Guarulhos Cargo Curbs Swamp Viracopos: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/guarulhos-cargo-curbs-viracopos-brazil-airfreight-miami-3pl.html): Guarulhos cargo curbs pushed Viracopos to crisis and lifted Brazil airfreight rates, The Loadstar reported. Lessons for businesses using a Miami 3PL.
 - 2026-12-09 · [Déficit dos EUA sobe 15% com tecnologia: lições para 3PL em Miami](https://miamialliance3pl.com/blog/deficit-comercial-eua-importacoes-tecnologia-licoes-3pl-miami.html): Transport Topics: o déficit comercial dos EUA subiu 15% em outubro, puxado por tecnologia. Veja o que muda para quem importa, exporta e usa 3PL em Miami.
 - 2026-12-09 · [Ikea despacha pedidos online desde tiendas: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/ikea-tiendas-despacho-pedidos-online-claves-3pl-miami.html): Ikea despacha pedidos en línea desde 25 tiendas en 10 países, según Digital Commerce 360. Lecciones sobre pedidos completos para quien usa un 3PL en Miami.
 - 2026-12-09 · [Importers Urged to Add Exit Clauses Before New Tariffs: Miami 3PL Lessons](https://miamialliance3pl.com/blog/importers-exit-clauses-section-301-tariffs-miami-3pl.html): The Loadstar reports importers are urged to add exit clauses as Section 301 tariffs loom. What it means for businesses that use 3PL services in Miami.
