@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-11 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 374
+Articles: 375
 
+- 2026-12-11 · [Falta capacidad de camiones en EE. UU.: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/falta-capacidad-camiones-eeuu-claves-3pl-miami.html): FreightWaves reporta que la relación cargas por camión subió hasta 7 a 1 tras Acción de Gracias. Qué implica para empresas con 3PL en Miami.
 - 2026-12-11 · [Peak Season Strains US Intermodal: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/peak-season-us-intermodal-congestion-lessons-miami-3pl.html): Rail backlogs at Los Angeles and Long Beach and tightening warehouse space could carry into 2027. What it means for 3PL services in Miami.
 - 2026-12-10 · [Importações de contêineres dos EUA batem recorde: lições para 3PL em Miami](https://miamialliance3pl.com/blog/importacoes-conteineres-eua-recorde-tarifas-licoes-3pl-miami.html): Importações de contêineres dos EUA batem recorde em outubro, segundo a NRF. Veja o que isso significa para quem usa serviços de 3PL em Miami.
 - 2026-12-10 · [CBP lanza verificación biométrica de salida: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/cbp-verificacion-biometrica-salida-cabotaje-3pl-miami.html): Transport Topics informa que CBP sumó una función biométrica de salida en CBP Link. Qué implica el cabotaje para importadores y usuarios de 3PL en Miami.
