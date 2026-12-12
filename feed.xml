@@ -6,8 +6,17 @@
     <atom:link href="https://miamialliance3pl.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and logistics news from Miami Alliance 3PL, a 3PL warehouse in Medley, Florida: 3PL services in Miami, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America trade.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:00:00 -0500</lastBuildDate>
     <generator>admin/site_index.py</generator>
+    <item>
+      <title>Container Rates Diverge Before Peak: Lessons for Miami 3PL Users</title>
+      <link>https://miamialliance3pl.com/blog/container-rates-diverge-pre-peak-lessons-miami-3pl.html</link>
+      <guid isPermaLink="true">https://miamialliance3pl.com/blog/container-rates-diverge-pre-peak-lessons-miami-3pl.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 -0500</pubDate>
+      <dc:creator>Miami Alliance 3PL</dc:creator>
+      <category>Freight</category>
+      <description>Drewry data shows Asia-Europe spot rates rising while transpacific rates ease. What the pre-peak ramp-up means for importers using a Miami 3PL.</description>
+    </item>
     <item>
       <title>Amazon testa robôs de entrega no Texas: lições para 3PL em Miami</title>
       <link>https://miamialliance3pl.com/blog/amazon-robos-entrega-ultima-milha-texas-licoes-3pl-miami.html</link>
@@ -448,15 +457,6 @@
       <dc:creator>Miami Alliance 3PL</dc:creator>
       <category>E-commerce</category>
       <description>As vendas comparáveis online da Williams-Sonoma subiram 6,8% mesmo com diesel mais caro e portos congestionados. Lições para quem usa 3PL em Miami.</description>
-    </item>
-    <item>
-      <title>Importaciones récord y carga inaccesible: claves para su 3PL en Miami</title>
-      <link>https://miamialliance3pl.com/blog/importaciones-record-carga-inaccesible-3pl-miami.html</link>
-      <guid isPermaLink="true">https://miamialliance3pl.com/blog/importaciones-record-carga-inaccesible-3pl-miami.html</guid>
-      <pubDate>Tue, 24 Nov 2026 08:00:00 -0500</pubDate>
-      <dc:creator>Miami Alliance 3PL</dc:creator>
-      <category>Puertos y comercio</category>
-      <description>Según Descartes, EE. UU. importó 2,674,808 TEU en octubre, pero la carga inaccesible frenó a los camioneros. Lo que implica para su 3PL en Miami.</description>
     </item>
   </channel>
 </rss>
