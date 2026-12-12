@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-12 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 377
+Articles: 378
 
+- 2026-12-12 · [East Coast Warehouse llega a 14 almacenes: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/east-coast-warehouse-compra-p-judge-claves-3pl-miami.html): East Coast Warehouse compró activos de P. Judge y llega a 14 almacenes. Qué significa para importadores y vendedores que usan servicios 3PL en Miami.
 - 2026-12-12 · [Container Rates Diverge Before Peak: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/container-rates-diverge-pre-peak-lessons-miami-3pl.html): Drewry data shows Asia-Europe spot rates rising while transpacific rates ease. What the pre-peak ramp-up means for importers using a Miami 3PL.
 - 2026-12-11 · [Amazon testa robôs de entrega no Texas: lições para 3PL em Miami](https://miamialliance3pl.com/blog/amazon-robos-entrega-ultima-milha-texas-licoes-3pl-miami.html): A Amazon testa em Austin robôs que ajudam a levar pacotes do veículo até a porta. Veja o que a última milha ensina a quem vende nos EUA e usa 3PL em Miami.
 - 2026-12-11 · [Falta capacidad de camiones en EE. UU.: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/falta-capacidad-camiones-eeuu-claves-3pl-miami.html): FreightWaves reporta que la relación cargas por camión subió hasta 7 a 1 tras Acción de Gracias. Qué implica para empresas con 3PL en Miami.
