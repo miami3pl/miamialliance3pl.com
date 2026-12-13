@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-13 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 381
+Articles: 382
 
+- 2026-12-13 · [O que o trem para Mundra ensina a quem usa 3PL em Miami](https://miamialliance3pl.com/blog/trem-mundra-planejamento-estoque-3pl-miami.html): A DP World lançou um serviço ferroviário para a ONE na Índia. Veja como coordenar embarque, recebimento e reposição de estoque com seu 3PL em Miami.
 - 2026-12-13 · [Global-e acuerda comprar Starlinks Global, firma de paquetería](https://miamialliance3pl.com/blog/global-e-compra-starlinks-envios-3pl-miami.html): Global-e acordó comprar Starlinks Global para integrarla a Passport Global. Qué revisar si su tienda despacha pedidos desde el Reino Unido y Miami.
 - 2026-12-13 · [How to Plan Miami 3PL Space as Warehouse Capacity Shrinks](https://miamialliance3pl.com/blog/warehouse-capacity-shrinks-miami-pallet-storage-planning.html): FreightWaves reports rising warehouse prices and shrinking capacity. Learn how to estimate pallet space in Miami when inbound shipments overlap.
 - 2026-12-12 · [Demanda ameaça frete aéreo Ásia-Europa em 2027: lições para 3PL em Miami](https://miamialliance3pl.com/blog/demanda-frete-aereo-asia-europa-licoes-3pl-miami.html): A demanda é a maior ameaça ao frete aéreo Ásia-Europa em 2027, diz o The Loadstar. Veja o que isso ensina a quem usa serviços de 3PL em Miami.
