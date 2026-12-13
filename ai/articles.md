@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-12 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-13 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 379
+Articles: 380
 
+- 2026-12-13 · [How to Plan Miami 3PL Space as Warehouse Capacity Shrinks](https://miamialliance3pl.com/blog/warehouse-capacity-shrinks-miami-pallet-storage-planning.html): FreightWaves reports rising warehouse prices and shrinking capacity. Learn how to estimate pallet space in Miami when inbound shipments overlap.
 - 2026-12-12 · [Demanda ameaça frete aéreo Ásia-Europa em 2027: lições para 3PL em Miami](https://miamialliance3pl.com/blog/demanda-frete-aereo-asia-europa-licoes-3pl-miami.html): A demanda é a maior ameaça ao frete aéreo Ásia-Europa em 2027, diz o The Loadstar. Veja o que isso ensina a quem usa serviços de 3PL em Miami.
 - 2026-12-12 · [East Coast Warehouse llega a 14 almacenes: claves para su 3PL en Miami](https://miamialliance3pl.com/blog/east-coast-warehouse-compra-p-judge-claves-3pl-miami.html): East Coast Warehouse compró activos de P. Judge y llega a 14 almacenes. Qué significa para importadores y vendedores que usan servicios 3PL en Miami.
 - 2026-12-12 · [Container Rates Diverge Before Peak: Lessons for Miami 3PL Users](https://miamialliance3pl.com/blog/container-rates-diverge-pre-peak-lessons-miami-3pl.html): Drewry data shows Asia-Europe spot rates rising while transpacific rates ease. What the pre-peak ramp-up means for importers using a Miami 3PL.
