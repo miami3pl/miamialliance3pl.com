@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-13 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-14 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 382
+Articles: 383
 
+- 2026-12-14 · [How to Plan Miami 3PL Receiving as Tariffs Change Sourcing](https://miamialliance3pl.com/blog/tariffs-supplier-changes-miami-3pl-receiving.html): As tariffs push U.S. importers to rethink sourcing, learn how to plan Miami 3PL receiving when different suppliers ship the same product.
 - 2026-12-13 · [O que o trem para Mundra ensina a quem usa 3PL em Miami](https://miamialliance3pl.com/blog/trem-mundra-planejamento-estoque-3pl-miami.html): A DP World lançou um serviço ferroviário para a ONE na Índia. Veja como coordenar embarque, recebimento e reposição de estoque com seu 3PL em Miami.
 - 2026-12-13 · [Global-e acuerda comprar Starlinks Global, firma de paquetería](https://miamialliance3pl.com/blog/global-e-compra-starlinks-envios-3pl-miami.html): Global-e acordó comprar Starlinks Global para integrarla a Passport Global. Qué revisar si su tienda despacha pedidos desde el Reino Unido y Miami.
 - 2026-12-13 · [How to Plan Miami 3PL Space as Warehouse Capacity Shrinks](https://miamialliance3pl.com/blog/warehouse-capacity-shrinks-miami-pallet-storage-planning.html): FreightWaves reports rising warehouse prices and shrinking capacity. Learn how to estimate pallet space in Miami when inbound shipments overlap.
