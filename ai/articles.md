@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-14 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 384
+Articles: 385
 
+- 2026-12-14 · [Como a etiqueta da caixa afeta a produtividade do 3PL em Miami](https://miamialliance3pl.com/blog/etiquetas-caixas-produtividade-armazem-3pl-miami.html): Veja como alinhar etiquetas, dados de estoque e previsões de demanda com o operador logístico em Miami para reduzir o retrabalho no armazém.
 - 2026-12-14 · [Cómo afectan los recargos de paquetería a los envíos desde Miami](https://miamialliance3pl.com/blog/recargos-paqueteria-costos-envios-desde-miami.html): Los recargos de temporada y los cargos mínimos pueden elevar el costo de sus envíos desde Miami. Sepa qué revisar en cada factura de paquetería.
 - 2026-12-14 · [How to Plan Miami 3PL Receiving as Tariffs Change Sourcing](https://miamialliance3pl.com/blog/tariffs-supplier-changes-miami-3pl-receiving.html): As tariffs push U.S. importers to rethink sourcing, learn how to plan Miami 3PL receiving when different suppliers ship the same product.
 - 2026-12-13 · [O que o trem para Mundra ensina a quem usa 3PL em Miami](https://miamialliance3pl.com/blog/trem-mundra-planejamento-estoque-3pl-miami.html): A DP World lançou um serviço ferroviário para a ONE na Índia. Veja como coordenar embarque, recebimento e reposição de estoque com seu 3PL em Miami.
