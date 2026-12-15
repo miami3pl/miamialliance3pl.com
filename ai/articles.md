@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-14 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-15 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 385
+Articles: 386
 
+- 2026-12-15 · [How Miami Sellers Should Read Cyber Week’s 99.4% On-Time Rate](https://miamialliance3pl.com/blog/cyber-week-delivery-performance-miami-3pl-shipping.html): FedEx and UPS achieved 99.4% on-time delivery during Cyber Week. Learn how Miami ecommerce sellers can use the figures to set holiday shipping expectations.
 - 2026-12-14 · [Como a etiqueta da caixa afeta a produtividade do 3PL em Miami](https://miamialliance3pl.com/blog/etiquetas-caixas-produtividade-armazem-3pl-miami.html): Veja como alinhar etiquetas, dados de estoque e previsões de demanda com o operador logístico em Miami para reduzir o retrabalho no armazém.
 - 2026-12-14 · [Cómo afectan los recargos de paquetería a los envíos desde Miami](https://miamialliance3pl.com/blog/recargos-paqueteria-costos-envios-desde-miami.html): Los recargos de temporada y los cargos mínimos pueden elevar el costo de sus envíos desde Miami. Sepa qué revisar en cada factura de paquetería.
 - 2026-12-14 · [How to Plan Miami 3PL Receiving as Tariffs Change Sourcing](https://miamialliance3pl.com/blog/tariffs-supplier-changes-miami-3pl-receiving.html): As tariffs push U.S. importers to rethink sourcing, learn how to plan Miami 3PL receiving when different suppliers ship the same product.
