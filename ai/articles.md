@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-15 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-16 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 388
+Articles: 389
 
+- 2026-12-16 · [What the U.S.-Vietnam Deal Leaves Open for Miami Importers](https://miamialliance3pl.com/blog/vietnam-trade-deal-miami-importers-tariff-planning.html): Trump announced a U.S.-Vietnam trade deal in Miami but gave no U.S. tariff rate for Vietnamese goods. Learn how to plan purchases and warehouse receiving.
 - 2026-12-15 · [Regra dos EUA contestada na Justiça pode atrasar cargas em Miami](https://miamialliance3pl.com/blog/regra-importadores-eua-recebimento-cargas-miami.html): Despachantes pedem a suspensão da nova regra dos EUA para importadores estrangeiros. Veja o que revisar antes de agendar o recebimento em Miami.
 - 2026-12-15 · [México exportó 19 % más camiones pesados a EE. UU. en noviembre](https://miamialliance3pl.com/blog/exportaciones-camiones-mexico-transporte-carga-miami.html): Las exportaciones mexicanas de camiones pesados a EE. UU. crecieron 19 %. Conozca qué conviene revisar al planificar el transporte de carga desde Miami.
 - 2026-12-15 · [How Miami Sellers Should Read Cyber Week’s 99.4% On-Time Rate](https://miamialliance3pl.com/blog/cyber-week-delivery-performance-miami-3pl-shipping.html): FedEx and UPS achieved 99.4% on-time delivery during Cyber Week. Learn how Miami ecommerce sellers can use the figures to set holiday shipping expectations.
