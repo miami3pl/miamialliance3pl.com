@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-16 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 390
+Articles: 391
 
+- 2026-12-16 · [Como planejar entregas de materiais de construção via Miami](https://miamialliance3pl.com/blog/planejamento-entregas-materiais-construcao-via-miami.html): Veja como ajustar o recebimento em Miami, a reserva de estoque e a entrega na obra quando o fornecedor muda o prazo de um material de construção.
 - 2026-12-16 · [Qué implica para Miami el caso de los vagones cisterna de México](https://miamialliance3pl.com/blog/vagones-cisterna-mexico-investigacion-envios-miami.html): EE. UU. investiga las importaciones de vagones cisterna de México. Sepa cuándo conviene revisar con su proveedor las entregas previstas en Miami.
 - 2026-12-16 · [What the U.S.-Vietnam Deal Leaves Open for Miami Importers](https://miamialliance3pl.com/blog/vietnam-trade-deal-miami-importers-tariff-planning.html): Trump announced a U.S.-Vietnam trade deal in Miami but gave no U.S. tariff rate for Vietnamese goods. Learn how to plan purchases and warehouse receiving.
 - 2026-12-15 · [Regra dos EUA contestada na Justiça pode atrasar cargas em Miami](https://miamialliance3pl.com/blog/regra-importadores-eua-recebimento-cargas-miami.html): Despachantes pedem a suspensão da nova regra dos EUA para importadores estrangeiros. Veja o que revisar antes de agendar o recebimento em Miami.
