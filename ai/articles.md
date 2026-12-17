@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-17 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 392
+Articles: 393
 
+- 2026-12-17 · [Walmart y Newegg adaptan la venta en línea a los agentes de compra](https://miamialliance3pl.com/blog/agentes-compra-pedidos-despacho-miami.html): Walmart, Newegg y Gap exploran nuevas formas de vender en línea. Sepa qué revisar en su catálogo y en los pedidos que despacha desde Miami.
 - 2026-12-17 · [What Amazon’s NYC Delivery Warning Means for Miami Sellers](https://miamialliance3pl.com/blog/amazon-nyc-delivery-warning-miami-sellers.html): Amazon says it could move delivery operations outside New York City. Miami sellers can check which orders might be affected before changing delivery dates.
 - 2026-12-16 · [Como planejar entregas de materiais de construção via Miami](https://miamialliance3pl.com/blog/planejamento-entregas-materiais-construcao-via-miami.html): Veja como ajustar o recebimento em Miami, a reserva de estoque e a entrega na obra quando o fornecedor muda o prazo de um material de construção.
 - 2026-12-16 · [Qué implica para Miami el caso de los vagones cisterna de México](https://miamialliance3pl.com/blog/vagones-cisterna-mexico-investigacion-envios-miami.html): EE. UU. investiga las importaciones de vagones cisterna de México. Sepa cuándo conviene revisar con su proveedor las entregas previstas en Miami.
