@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-17 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 393
+Articles: 394
 
+- 2026-12-17 · [Como planejar o estoque em Miami com a alta das reservas em Los Angeles](https://miamialliance3pl.com/blog/reservas-los-angeles-reposicao-estoque-miami.html): Reservas de importação sobem em Los Angeles e Long Beach. Veja como revisar prazos de reposição em Miami para cargas que passam pela Califórnia.
 - 2026-12-17 · [Walmart y Newegg adaptan la venta en línea a los agentes de compra](https://miamialliance3pl.com/blog/agentes-compra-pedidos-despacho-miami.html): Walmart, Newegg y Gap exploran nuevas formas de vender en línea. Sepa qué revisar en su catálogo y en los pedidos que despacha desde Miami.
 - 2026-12-17 · [What Amazon’s NYC Delivery Warning Means for Miami Sellers](https://miamialliance3pl.com/blog/amazon-nyc-delivery-warning-miami-sellers.html): Amazon says it could move delivery operations outside New York City. Miami sellers can check which orders might be affected before changing delivery dates.
 - 2026-12-16 · [Como planejar entregas de materiais de construção via Miami](https://miamialliance3pl.com/blog/planejamento-entregas-materiais-construcao-via-miami.html): Veja como ajustar o recebimento em Miami, a reserva de estoque e a entrega na obra quando o fornecedor muda o prazo de um material de construção.
