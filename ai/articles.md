@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-16 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-17 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 391
+Articles: 392
 
+- 2026-12-17 · [What Amazon’s NYC Delivery Warning Means for Miami Sellers](https://miamialliance3pl.com/blog/amazon-nyc-delivery-warning-miami-sellers.html): Amazon says it could move delivery operations outside New York City. Miami sellers can check which orders might be affected before changing delivery dates.
 - 2026-12-16 · [Como planejar entregas de materiais de construção via Miami](https://miamialliance3pl.com/blog/planejamento-entregas-materiais-construcao-via-miami.html): Veja como ajustar o recebimento em Miami, a reserva de estoque e a entrega na obra quando o fornecedor muda o prazo de um material de construção.
 - 2026-12-16 · [Qué implica para Miami el caso de los vagones cisterna de México](https://miamialliance3pl.com/blog/vagones-cisterna-mexico-investigacion-envios-miami.html): EE. UU. investiga las importaciones de vagones cisterna de México. Sepa cuándo conviene revisar con su proveedor las entregas previstas en Miami.
 - 2026-12-16 · [What the U.S.-Vietnam Deal Leaves Open for Miami Importers](https://miamialliance3pl.com/blog/vietnam-trade-deal-miami-importers-tariff-planning.html): Trump announced a U.S.-Vietnam trade deal in Miami but gave no U.S. tariff rate for Vietnamese goods. Learn how to plan purchases and warehouse receiving.

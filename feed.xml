@@ -6,8 +6,17 @@
     <atom:link href="https://miamialliance3pl.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and logistics news from Miami Alliance 3PL, a 3PL warehouse in Medley, Florida: 3PL services in Miami, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America trade.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 -0500</lastBuildDate>
     <generator>admin/site_index.py</generator>
+    <item>
+      <title>What Amazon’s NYC Delivery Warning Means for Miami Sellers</title>
+      <link>https://miamialliance3pl.com/blog/amazon-nyc-delivery-warning-miami-sellers.html</link>
+      <guid isPermaLink="true">https://miamialliance3pl.com/blog/amazon-nyc-delivery-warning-miami-sellers.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0500</pubDate>
+      <dc:creator>Miami Alliance 3PL</dc:creator>
+      <category>Last-Mile</category>
+      <description>Amazon says it could move delivery operations outside New York City. Miami sellers can check which orders might be affected before changing delivery dates.</description>
+    </item>
     <item>
       <title>Como planejar entregas de materiais de construção via Miami</title>
       <link>https://miamialliance3pl.com/blog/planejamento-entregas-materiais-construcao-via-miami.html</link>
@@ -448,15 +457,6 @@
       <dc:creator>Miami Alliance 3PL</dc:creator>
       <category>Supply Chain</category>
       <description>FreightWaves reports Huntington National Bank is contesting former R&amp;R CEO Rich Francis' bankruptcy exemptions. Lessons for shippers using a Miami 3PL.</description>
-    </item>
-    <item>
-      <title>Golpes com IA na Black Friday: o que muda para quem usa 3PL em Miami</title>
-      <link>https://miamialliance3pl.com/blog/golpes-ia-black-friday-marcas-3pl-miami.html</link>
-      <guid isPermaLink="true">https://miamialliance3pl.com/blog/golpes-ia-black-friday-marcas-3pl-miami.html</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 -0500</pubDate>
-      <dc:creator>Miami Alliance 3PL</dc:creator>
-      <category>E-commerce</category>
-      <description>A WLRN mostra como golpistas usam IA para copiar marcas na Black Friday. Veja o que isso significa para vendedores brasileiros que usam 3PL em Miami.</description>
     </item>
   </channel>
 </rss>
