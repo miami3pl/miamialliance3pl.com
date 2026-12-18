@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-18 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 395
+Articles: 396
 
+- 2026-12-18 · [Qué implica para Miami el voto de Nueva York sobre paquetería](https://miamialliance3pl.com/blog/reparto-paquetes-nueva-york-envios-desde-miami.html): El Concejo de Nueva York aprobó un proyecto para regular el reparto de paquetes. Sepa qué plazos revisar si despacha pedidos desde Miami.
 - 2026-12-18 · [Planning Miami Inventory After TikTok Shop’s 123% Toy Surge](https://miamialliance3pl.com/blog/tiktok-shop-holiday-sales-miami-inventory-planning.html): Marketplace Pulse found toys grew fastest on TikTok Shop, but beauty added more units. Here’s how Miami sellers can use that gap to plan January inventory.
 - 2026-12-17 · [Como planejar o estoque em Miami com a alta das reservas em Los Angeles](https://miamialliance3pl.com/blog/reservas-los-angeles-reposicao-estoque-miami.html): Reservas de importação sobem em Los Angeles e Long Beach. Veja como revisar prazos de reposição em Miami para cargas que passam pela Califórnia.
 - 2026-12-17 · [Walmart y Newegg adaptan la venta en línea a los agentes de compra](https://miamialliance3pl.com/blog/agentes-compra-pedidos-despacho-miami.html): Walmart, Newegg y Gap exploran nuevas formas de vender en línea. Sepa qué revisar en su catálogo y en los pedidos que despacha desde Miami.
