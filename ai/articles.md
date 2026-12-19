@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-19 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 398
+Articles: 399
 
+- 2026-12-19 · [Un avión de carga de FedEx se salió de una pista mojada en Miami](https://miamialliance3pl.com/blog/fedex-pista-mojada-miami-recepcion-carga-aerea.html): FreightWaves detalló la salida de pista de un avión de FedEx en Miami. Qué conviene verificar antes de asignar la carga aérea a pedidos de clientes.
 - 2026-12-19 · [Cyber 5 Sales Rose 9.9% as Miami Sellers Plan for 2027](https://miamialliance3pl.com/blog/cyber-five-sales-miami-fulfillment-planning.html): Cyber 5 online sales rose 9.9%. Learn how to use order timing, product counts and shipping costs to plan your next promotion with a Miami 3PL.
 - 2026-12-18 · [Câmara de Nova York aprova limites ao controle da Amazon sobre entregas](https://miamialliance3pl.com/blog/entregas-amazon-nova-york-envios-miami.html): A Câmara de Nova York aprovou limites ao controle da Amazon sobre entregas. Veja o que conferir antes de mudar prazos de envio a partir de Miami.
 - 2026-12-18 · [Qué implica para Miami el voto de Nueva York sobre paquetería](https://miamialliance3pl.com/blog/reparto-paquetes-nueva-york-envios-desde-miami.html): El Concejo de Nueva York aprobó un proyecto para regular el reparto de paquetes. Sepa qué plazos revisar si despacha pedidos desde Miami.
