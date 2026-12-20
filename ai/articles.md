@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-19 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-20 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 400
+Articles: 401
 
+- 2026-12-20 · [What Mexico’s 27.6% Drop in Cargo Theft Means for Miami Importers](https://miamialliance3pl.com/blog/mexico-cargo-theft-miami-importers-inventory.html): Mexico recorded 27.6% fewer cargo theft reports. See how Miami importers can assess trucking routes and decide which orders to fill if a load runs late.
 - 2026-12-19 · [Amazon fecha acordo com a Zipline para entregas por drone](https://miamialliance3pl.com/blog/amazon-zipline-entregas-drone-prazos-envios-miami.html): Segundo o Transport Topics, a Zipline deve começar a entregar pedidos da Amazon em 2027. Veja como avaliar os prazos de envio a partir de Miami.
 - 2026-12-19 · [Un avión de carga de FedEx se salió de una pista mojada en Miami](https://miamialliance3pl.com/blog/fedex-pista-mojada-miami-recepcion-carga-aerea.html): FreightWaves detalló la salida de pista de un avión de FedEx en Miami. Qué conviene verificar antes de asignar la carga aérea a pedidos de clientes.
 - 2026-12-19 · [Cyber 5 Sales Rose 9.9% as Miami Sellers Plan for 2027](https://miamialliance3pl.com/blog/cyber-five-sales-miami-fulfillment-planning.html): Cyber 5 online sales rose 9.9%. Learn how to use order timing, product counts and shipping costs to plan your next promotion with a Miami 3PL.
