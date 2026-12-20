@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-20 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 402
+Articles: 403
 
+- 2026-12-20 · [Como repor o estoque em Miami com a alta dos preços de importação nos EUA](https://miamialliance3pl.com/blog/alta-precos-importacao-eua-reposicao-estoque-miami.html): Os preços de importação dos EUA subiram 0,8% em novembro. Veja como comparar cotações e planejar a reposição de eletrônicos em Miami.
 - 2026-12-20 · [El voto de Nueva York sobre Amazon y los envíos desde Miami](https://miamialliance3pl.com/blog/amazon-reparto-nueva-york-despachos-desde-miami.html): Nueva York aprobó límites al control de Amazon sobre el reparto. Qué revisar en los costos y plazos de entrega de los pedidos que salen de Miami.
 - 2026-12-20 · [What Mexico’s 27.6% Drop in Cargo Theft Means for Miami Importers](https://miamialliance3pl.com/blog/mexico-cargo-theft-miami-importers-inventory.html): Mexico recorded 27.6% fewer cargo theft reports. See how Miami importers can assess trucking routes and decide which orders to fill if a load runs late.
 - 2026-12-19 · [Amazon fecha acordo com a Zipline para entregas por drone](https://miamialliance3pl.com/blog/amazon-zipline-entregas-drone-prazos-envios-miami.html): Segundo o Transport Topics, a Zipline deve começar a entregar pedidos da Amazon em 2027. Veja como avaliar os prazos de envio a partir de Miami.
