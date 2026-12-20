@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-20 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 401
+Articles: 402
 
+- 2026-12-20 · [El voto de Nueva York sobre Amazon y los envíos desde Miami](https://miamialliance3pl.com/blog/amazon-reparto-nueva-york-despachos-desde-miami.html): Nueva York aprobó límites al control de Amazon sobre el reparto. Qué revisar en los costos y plazos de entrega de los pedidos que salen de Miami.
 - 2026-12-20 · [What Mexico’s 27.6% Drop in Cargo Theft Means for Miami Importers](https://miamialliance3pl.com/blog/mexico-cargo-theft-miami-importers-inventory.html): Mexico recorded 27.6% fewer cargo theft reports. See how Miami importers can assess trucking routes and decide which orders to fill if a load runs late.
 - 2026-12-19 · [Amazon fecha acordo com a Zipline para entregas por drone](https://miamialliance3pl.com/blog/amazon-zipline-entregas-drone-prazos-envios-miami.html): Segundo o Transport Topics, a Zipline deve começar a entregar pedidos da Amazon em 2027. Veja como avaliar os prazos de envio a partir de Miami.
 - 2026-12-19 · [Un avión de carga de FedEx se salió de una pista mojada en Miami](https://miamialliance3pl.com/blog/fedex-pista-mojada-miami-recepcion-carga-aerea.html): FreightWaves detalló la salida de pista de un avión de FedEx en Miami. Qué conviene verificar antes de asignar la carga aérea a pedidos de clientes.
