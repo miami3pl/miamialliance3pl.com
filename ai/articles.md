@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-21 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 405
+Articles: 406
 
+- 2026-12-21 · [O caso da GM e o custo de manter estoque de segurança em Miami](https://miamialliance3pl.com/blog/gm-custo-estoque-seguranca-miami.html): Segundo o site Supply Chain Brain, a GM reviu pedidos de estoque extra de peças da China. Veja como calcular a reserva e o espaço para paletes em Miami.
 - 2026-12-21 · [Exportar chips desde Miami tras el voto del Senado de EE. UU.](https://miamialliance3pl.com/blog/exportacion-chips-miami-voto-senado.html): El Senado de EE. UU. aprobó un proyecto sobre exportación de chips. Qué revisar en los pedidos de electrónica que se despachan desde Miami.
 - 2026-12-21 · [Before You Reorder, Check What Your Miami 3PL Can Ship](https://miamialliance3pl.com/blog/miami-3pl-inventory-visibility-before-reordering.html): A warehouse count can be accurate even when some goods are unavailable. Learn what to check with your Miami 3PL before placing a repeat order.
 - 2026-12-20 · [Como repor o estoque em Miami com a alta dos preços de importação nos EUA](https://miamialliance3pl.com/blog/alta-precos-importacao-eua-reposicao-estoque-miami.html): Os preços de importação dos EUA subiram 0,8% em novembro. Veja como comparar cotações e planejar a reposição de eletrônicos em Miami.
