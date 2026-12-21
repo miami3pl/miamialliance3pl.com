@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-20 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-21 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 403
+Articles: 404
 
+- 2026-12-21 · [Before You Reorder, Check What Your Miami 3PL Can Ship](https://miamialliance3pl.com/blog/miami-3pl-inventory-visibility-before-reordering.html): A warehouse count can be accurate even when some goods are unavailable. Learn what to check with your Miami 3PL before placing a repeat order.
 - 2026-12-20 · [Como repor o estoque em Miami com a alta dos preços de importação nos EUA](https://miamialliance3pl.com/blog/alta-precos-importacao-eua-reposicao-estoque-miami.html): Os preços de importação dos EUA subiram 0,8% em novembro. Veja como comparar cotações e planejar a reposição de eletrônicos em Miami.
 - 2026-12-20 · [El voto de Nueva York sobre Amazon y los envíos desde Miami](https://miamialliance3pl.com/blog/amazon-reparto-nueva-york-despachos-desde-miami.html): Nueva York aprobó límites al control de Amazon sobre el reparto. Qué revisar en los costos y plazos de entrega de los pedidos que salen de Miami.
 - 2026-12-20 · [What Mexico’s 27.6% Drop in Cargo Theft Means for Miami Importers](https://miamialliance3pl.com/blog/mexico-cargo-theft-miami-importers-inventory.html): Mexico recorded 27.6% fewer cargo theft reports. See how Miami importers can assess trucking routes and decide which orders to fill if a load runs late.
