@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-22 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 408
+Articles: 409
 
+- 2026-12-22 · [Frete em Miami após decisão dos EUA sobre semirreboques](https://miamialliance3pl.com/blog/frete-miami-dumping-semireboques-eua.html): Os EUA elevaram as margens de dumping para semirreboques do Canadá e do México. Veja como avaliar uma cotação de frete para cargas que saem de Miami.
 - 2026-12-22 · [Qué implica la denuncia contra Amazon para quienes venden desde Miami](https://miamialliance3pl.com/blog/denuncia-laboral-amazon-reparto-pedidos-desde-miami.html): Una denuncia laboral en Illinois cuestiona el papel de Amazon en el reparto de paquetes. Qué conviene revisar si su empresa despacha pedidos desde Miami.
 - 2026-12-22 · [Miami Importers Who Never Sued May Qualify for Tariff Refunds](https://miamialliance3pl.com/blog/ieepa-tariff-refunds-miami-importers.html): Miami importers who paid IEEPA tariffs may qualify for refunds without suing. Learn which entries to review with your broker before budgeting for new stock.
 - 2026-12-21 · [O caso da GM e o custo de manter estoque de segurança em Miami](https://miamialliance3pl.com/blog/gm-custo-estoque-seguranca-miami.html): Segundo o site Supply Chain Brain, a GM reviu pedidos de estoque extra de peças da China. Veja como calcular a reserva e o espaço para paletes em Miami.
