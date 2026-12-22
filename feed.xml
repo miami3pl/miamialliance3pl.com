@@ -6,8 +6,17 @@
     <atom:link href="https://miamialliance3pl.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and logistics news from Miami Alliance 3PL, a 3PL warehouse in Medley, Florida: 3PL services in Miami, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America trade.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:00:00 -0500</lastBuildDate>
     <generator>admin/site_index.py</generator>
+    <item>
+      <title>Miami Importers Who Never Sued May Qualify for Tariff Refunds</title>
+      <link>https://miamialliance3pl.com/blog/ieepa-tariff-refunds-miami-importers.html</link>
+      <guid isPermaLink="true">https://miamialliance3pl.com/blog/ieepa-tariff-refunds-miami-importers.html</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0500</pubDate>
+      <dc:creator>Miami Alliance 3PL</dc:creator>
+      <category>Tariffs &amp; Customs</category>
+      <description>Miami importers who paid IEEPA tariffs may qualify for refunds without suing. Learn which entries to review with your broker before budgeting for new stock.</description>
+    </item>
     <item>
       <title>O caso da GM e o custo de manter estoque de segurança em Miami</title>
       <link>https://miamialliance3pl.com/blog/gm-custo-estoque-seguranca-miami.html</link>
@@ -448,15 +457,6 @@
       <dc:creator>Miami Alliance 3PL</dc:creator>
       <category>Carga</category>
       <description>A nova regra dos EUA para produtos de computação avançada inclui o Brasil e pressiona a carga aérea. Veja o que muda para quem usa 3PL em Miami.</description>
-    </item>
-    <item>
-      <title>Exportaciones del Mercosur a la UE suben 27%: claves para su 3PL en Miami</title>
-      <link>https://miamialliance3pl.com/blog/acuerdo-ue-mercosur-exportaciones-3pl-miami.html</link>
-      <guid isPermaLink="true">https://miamialliance3pl.com/blog/acuerdo-ue-mercosur-exportaciones-3pl-miami.html</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 -0500</pubDate>
-      <dc:creator>Miami Alliance 3PL</dc:creator>
-      <category>Comercio con Latinoamérica</category>
-      <description>Según el comisario de Comercio de la UE, las exportaciones del Mercosur a Europa subieron 27%. Qué implica para empresas que usan un 3PL en Miami.</description>
     </item>
   </channel>
 </rss>

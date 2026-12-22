@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-21 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-22 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 406
+Articles: 407
 
+- 2026-12-22 · [Miami Importers Who Never Sued May Qualify for Tariff Refunds](https://miamialliance3pl.com/blog/ieepa-tariff-refunds-miami-importers.html): Miami importers who paid IEEPA tariffs may qualify for refunds without suing. Learn which entries to review with your broker before budgeting for new stock.
 - 2026-12-21 · [O caso da GM e o custo de manter estoque de segurança em Miami](https://miamialliance3pl.com/blog/gm-custo-estoque-seguranca-miami.html): Segundo o site Supply Chain Brain, a GM reviu pedidos de estoque extra de peças da China. Veja como calcular a reserva e o espaço para paletes em Miami.
 - 2026-12-21 · [Exportar chips desde Miami tras el voto del Senado de EE. UU.](https://miamialliance3pl.com/blog/exportacion-chips-miami-voto-senado.html): El Senado de EE. UU. aprobó un proyecto sobre exportación de chips. Qué revisar en los pedidos de electrónica que se despachan desde Miami.
 - 2026-12-21 · [Before You Reorder, Check What Your Miami 3PL Can Ship](https://miamialliance3pl.com/blog/miami-3pl-inventory-visibility-before-reordering.html): A warehouse count can be accurate even when some goods are unavailable. Learn what to check with your Miami 3PL before placing a repeat order.

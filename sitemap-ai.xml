@@ -214,9 +214,15 @@
   <!-- latest-articles:start (maintained by admin/site_index.py) -->
   <url>
     <loc>https://miamialliance3pl.com/ai/articles.md</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://miamialliance3pl.com/blog/ieepa-tariff-refunds-miami-importers.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://miamialliance3pl.com/blog/gm-custo-estoque-seguranca-miami.html</loc>
@@ -269,12 +275,6 @@
   <url>
     <loc>https://miamialliance3pl.com/blog/cyber-five-sales-miami-fulfillment-planning.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://miamialliance3pl.com/blog/entregas-amazon-nova-york-envios-miami.html</loc>
-    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
