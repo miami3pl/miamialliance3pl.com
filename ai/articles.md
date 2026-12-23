@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-23 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 411
+Articles: 412
 
+- 2026-12-23 · [Nova regra dos EUA para trens do México e a reposição em Miami](https://miamialliance3pl.com/blog/regra-trens-mexico-reposicao-estoque-miami.html): Os EUA vão permitir a troca de equipes ferroviárias até 10 milhas da fronteira com o México. Veja quando rever os prazos de reposição em Miami.
 - 2026-12-23 · [Cuatro errores en la declaración aduanera al importar a Miami](https://miamialliance3pl.com/blog/errores-declaracion-aduanera-importaciones-miami.html): Al importar a Miami, revise cómo se reflejan en la declaración aduanera los moldes, los ajustes de precios, los cambios de diseño y el origen del producto.
 - 2026-12-23 · [What U.S.-Colombia Tariff Talks Mean for Miami Apparel Buyers](https://miamialliance3pl.com/blog/colombia-tariff-deal-miami-apparel-importers.html): The proposed U.S.-Colombia deal could ease tariffs on Colombian apparel. Miami importers can plan purchases and warehouse receiving while terms are pending.
 - 2026-12-22 · [Frete em Miami após decisão dos EUA sobre semirreboques](https://miamialliance3pl.com/blog/frete-miami-dumping-semireboques-eua.html): Os EUA elevaram as margens de dumping para semirreboques do Canadá e do México. Veja como avaliar uma cotação de frete para cargas que saem de Miami.
