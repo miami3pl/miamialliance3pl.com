@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-22 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-23 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 409
+Articles: 410
 
+- 2026-12-23 · [What U.S.-Colombia Tariff Talks Mean for Miami Apparel Buyers](https://miamialliance3pl.com/blog/colombia-tariff-deal-miami-apparel-importers.html): The proposed U.S.-Colombia deal could ease tariffs on Colombian apparel. Miami importers can plan purchases and warehouse receiving while terms are pending.
 - 2026-12-22 · [Frete em Miami após decisão dos EUA sobre semirreboques](https://miamialliance3pl.com/blog/frete-miami-dumping-semireboques-eua.html): Os EUA elevaram as margens de dumping para semirreboques do Canadá e do México. Veja como avaliar uma cotação de frete para cargas que saem de Miami.
 - 2026-12-22 · [Qué implica la denuncia contra Amazon para quienes venden desde Miami](https://miamialliance3pl.com/blog/denuncia-laboral-amazon-reparto-pedidos-desde-miami.html): Una denuncia laboral en Illinois cuestiona el papel de Amazon en el reparto de paquetes. Qué conviene revisar si su empresa despacha pedidos desde Miami.
 - 2026-12-22 · [Miami Importers Who Never Sued May Qualify for Tariff Refunds](https://miamialliance3pl.com/blog/ieepa-tariff-refunds-miami-importers.html): Miami importers who paid IEEPA tariffs may qualify for refunds without suing. Learn which entries to review with your broker before budgeting for new stock.
