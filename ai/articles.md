@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-23 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 410
+Articles: 411
 
+- 2026-12-23 · [Cuatro errores en la declaración aduanera al importar a Miami](https://miamialliance3pl.com/blog/errores-declaracion-aduanera-importaciones-miami.html): Al importar a Miami, revise cómo se reflejan en la declaración aduanera los moldes, los ajustes de precios, los cambios de diseño y el origen del producto.
 - 2026-12-23 · [What U.S.-Colombia Tariff Talks Mean for Miami Apparel Buyers](https://miamialliance3pl.com/blog/colombia-tariff-deal-miami-apparel-importers.html): The proposed U.S.-Colombia deal could ease tariffs on Colombian apparel. Miami importers can plan purchases and warehouse receiving while terms are pending.
 - 2026-12-22 · [Frete em Miami após decisão dos EUA sobre semirreboques](https://miamialliance3pl.com/blog/frete-miami-dumping-semireboques-eua.html): Os EUA elevaram as margens de dumping para semirreboques do Canadá e do México. Veja como avaliar uma cotação de frete para cargas que saem de Miami.
 - 2026-12-22 · [Qué implica la denuncia contra Amazon para quienes venden desde Miami](https://miamialliance3pl.com/blog/denuncia-laboral-amazon-reparto-pedidos-desde-miami.html): Una denuncia laboral en Illinois cuestiona el papel de Amazon en el reparto de paquetes. Qué conviene revisar si su empresa despacha pedidos desde Miami.
