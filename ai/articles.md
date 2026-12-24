@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-24 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 413
+Articles: 414
 
+- 2026-12-24 · [Cómo presupuestar en Miami tras el alza del flete desde Asia](https://miamialliance3pl.com/blog/alza-flete-asia-presupuesto-importadores-miami.html): El flete de Asia a la costa este de EE. UU. subió 3 %. Revise cómo calcular el costo por unidad y decidir qué mercancía adelantar a Miami.
 - 2026-12-24 · [What the 60-Day Tariff Refund Order Means for Miami Importers](https://miamialliance3pl.com/blog/smaller-miami-importers-tariff-refund-deadline.html): Smaller Miami importers may gain access to tariff refunds. Learn what the court's 60-day deadline covers and how to plan your next inventory purchase.
 - 2026-12-23 · [Nova regra dos EUA para trens do México e a reposição em Miami](https://miamialliance3pl.com/blog/regra-trens-mexico-reposicao-estoque-miami.html): Os EUA vão permitir a troca de equipes ferroviárias até 10 milhas da fronteira com o México. Veja quando rever os prazos de reposição em Miami.
 - 2026-12-23 · [Cuatro errores en la declaración aduanera al importar a Miami](https://miamialliance3pl.com/blog/errores-declaracion-aduanera-importaciones-miami.html): Al importar a Miami, revise cómo se reflejan en la declaración aduanera los moldes, los ajustes de precios, los cambios de diseño y el origen del producto.
