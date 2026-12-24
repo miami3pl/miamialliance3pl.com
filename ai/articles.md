@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-24 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 414
+Articles: 415
 
+- 2026-12-24 · [Temu alcança a Amazon em pesquisa de e-commerce internacional](https://miamialliance3pl.com/blog/temu-amazon-compras-internacionais-estoque-miami.html): Temu e Amazon empataram em participação nas compras internacionais pesquisadas. Veja como avaliar custos de envio e estoque em Miami para vender nos EUA.
 - 2026-12-24 · [Cómo presupuestar en Miami tras el alza del flete desde Asia](https://miamialliance3pl.com/blog/alza-flete-asia-presupuesto-importadores-miami.html): El flete de Asia a la costa este de EE. UU. subió 3 %. Revise cómo calcular el costo por unidad y decidir qué mercancía adelantar a Miami.
 - 2026-12-24 · [What the 60-Day Tariff Refund Order Means for Miami Importers](https://miamialliance3pl.com/blog/smaller-miami-importers-tariff-refund-deadline.html): Smaller Miami importers may gain access to tariff refunds. Learn what the court's 60-day deadline covers and how to plan your next inventory purchase.
 - 2026-12-23 · [Nova regra dos EUA para trens do México e a reposição em Miami](https://miamialliance3pl.com/blog/regra-trens-mexico-reposicao-estoque-miami.html): Os EUA vão permitir a troca de equipes ferroviárias até 10 milhas da fronteira com o México. Veja quando rever os prazos de reposição em Miami.
