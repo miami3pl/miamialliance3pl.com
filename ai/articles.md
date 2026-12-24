@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-23 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-24 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 412
+Articles: 413
 
+- 2026-12-24 · [What the 60-Day Tariff Refund Order Means for Miami Importers](https://miamialliance3pl.com/blog/smaller-miami-importers-tariff-refund-deadline.html): Smaller Miami importers may gain access to tariff refunds. Learn what the court's 60-day deadline covers and how to plan your next inventory purchase.
 - 2026-12-23 · [Nova regra dos EUA para trens do México e a reposição em Miami](https://miamialliance3pl.com/blog/regra-trens-mexico-reposicao-estoque-miami.html): Os EUA vão permitir a troca de equipes ferroviárias até 10 milhas da fronteira com o México. Veja quando rever os prazos de reposição em Miami.
 - 2026-12-23 · [Cuatro errores en la declaración aduanera al importar a Miami](https://miamialliance3pl.com/blog/errores-declaracion-aduanera-importaciones-miami.html): Al importar a Miami, revise cómo se reflejan en la declaración aduanera los moldes, los ajustes de precios, los cambios de diseño y el origen del producto.
 - 2026-12-23 · [What U.S.-Colombia Tariff Talks Mean for Miami Apparel Buyers](https://miamialliance3pl.com/blog/colombia-tariff-deal-miami-apparel-importers.html): The proposed U.S.-Colombia deal could ease tariffs on Colombian apparel. Miami importers can plan purchases and warehouse receiving while terms are pending.
