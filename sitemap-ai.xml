@@ -214,9 +214,15 @@
   <!-- latest-articles:start (maintained by admin/site_index.py) -->
   <url>
     <loc>https://miamialliance3pl.com/ai/articles.md</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://miamialliance3pl.com/blog/us-china-trade-truce-miami-inventory-planning.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://miamialliance3pl.com/blog/temu-amazon-compras-internacionais-estoque-miami.html</loc>
@@ -269,12 +275,6 @@
   <url>
     <loc>https://miamialliance3pl.com/blog/ieepa-tariff-refunds-miami-importers.html</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://miamialliance3pl.com/blog/gm-custo-estoque-seguranca-miami.html</loc>
-    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

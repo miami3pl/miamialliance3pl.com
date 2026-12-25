@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-24 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-25 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 415
+Articles: 416
 
+- 2026-12-25 · [What the U.S.-China Trade Truce Extension Means for Miami Buyers](https://miamialliance3pl.com/blog/us-china-trade-truce-miami-inventory-planning.html): The U.S.-China trade truce now runs to July 10. Miami importers can use supplier confirmations and warehouse counts to plan for partial shipments.
 - 2026-12-24 · [Temu alcança a Amazon em pesquisa de e-commerce internacional](https://miamialliance3pl.com/blog/temu-amazon-compras-internacionais-estoque-miami.html): Temu e Amazon empataram em participação nas compras internacionais pesquisadas. Veja como avaliar custos de envio e estoque em Miami para vender nos EUA.
 - 2026-12-24 · [Cómo presupuestar en Miami tras el alza del flete desde Asia](https://miamialliance3pl.com/blog/alza-flete-asia-presupuesto-importadores-miami.html): El flete de Asia a la costa este de EE. UU. subió 3 %. Revise cómo calcular el costo por unidad y decidir qué mercancía adelantar a Miami.
 - 2026-12-24 · [What the 60-Day Tariff Refund Order Means for Miami Importers](https://miamialliance3pl.com/blog/smaller-miami-importers-tariff-refund-deadline.html): Smaller Miami importers may gain access to tariff refunds. Learn what the court's 60-day deadline covers and how to plan your next inventory purchase.

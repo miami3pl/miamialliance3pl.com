@@ -6,8 +6,17 @@
     <atom:link href="https://miamialliance3pl.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and logistics news from Miami Alliance 3PL, a 3PL warehouse in Medley, Florida: 3PL services in Miami, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America trade.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:00:00 -0500</lastBuildDate>
     <generator>admin/site_index.py</generator>
+    <item>
+      <title>What the U.S.-China Trade Truce Extension Means for Miami Buyers</title>
+      <link>https://miamialliance3pl.com/blog/us-china-trade-truce-miami-inventory-planning.html</link>
+      <guid isPermaLink="true">https://miamialliance3pl.com/blog/us-china-trade-truce-miami-inventory-planning.html</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 -0500</pubDate>
+      <dc:creator>Miami Alliance 3PL</dc:creator>
+      <category>Tariffs &amp; Customs</category>
+      <description>The U.S.-China trade truce now runs to July 10. Miami importers can use supplier confirmations and warehouse counts to plan for partial shipments.</description>
+    </item>
     <item>
       <title>Temu alcança a Amazon em pesquisa de e-commerce internacional</title>
       <link>https://miamialliance3pl.com/blog/temu-amazon-compras-internacionais-estoque-miami.html</link>
@@ -448,15 +457,6 @@
       <dc:creator>Miami Alliance 3PL</dc:creator>
       <category>Tecnologia</category>
       <description>Pesquisa do MIT e da Mecalux mostra agentes de IA movendo estoque sem aprovação humana. Veja o que perguntar ao seu provedor de serviços de 3PL em Miami.</description>
-    </item>
-    <item>
-      <title>Congestión en Guarulhos desvía carga aérea: claves para su 3PL en Miami</title>
-      <link>https://miamialliance3pl.com/blog/congestion-guarulhos-carga-aerea-desvios-3pl-miami.html</link>
-      <guid isPermaLink="true">https://miamialliance3pl.com/blog/congestion-guarulhos-carga-aerea-desvios-3pl-miami.html</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 -0500</pubDate>
-      <dc:creator>Miami Alliance 3PL</dc:creator>
-      <category>Carga</category>
-      <description>Guarulhos suspendió llegadas de carga aérea internacional y Viracopos se saturó. Qué implica para importadores y vendedores que usan 3PL en Miami.</description>
     </item>
   </channel>
 </rss>

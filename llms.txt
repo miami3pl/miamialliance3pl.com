@@ -72,6 +72,7 @@ Miami Alliance 3PL provides 3PL services in Miami from its warehouse at 8780 NW 
 
 Newest original articles from the Miami Alliance 3PL blog. Full index of every article: [https://miamialliance3pl.com/ai/articles.md](https://miamialliance3pl.com/ai/articles.md). RSS: [https://miamialliance3pl.com/feed.xml](https://miamialliance3pl.com/feed.xml).
 
+- [What the U.S.-China Trade Truce Extension Means for Miami Buyers](https://miamialliance3pl.com/blog/us-china-trade-truce-miami-inventory-planning.html): The U.S.-China trade truce now runs to July 10. Miami importers can use supplier confirmations and warehouse counts to plan for partial shipments. (published 2026-12-25)
 - [Temu alcança a Amazon em pesquisa de e-commerce internacional](https://miamialliance3pl.com/blog/temu-amazon-compras-internacionais-estoque-miami.html): Temu e Amazon empataram em participação nas compras internacionais pesquisadas. Veja como avaliar custos de envio e estoque em Miami para vender nos EUA. (published 2026-12-24)
 - [Cómo presupuestar en Miami tras el alza del flete desde Asia](https://miamialliance3pl.com/blog/alza-flete-asia-presupuesto-importadores-miami.html): El flete de Asia a la costa este de EE. UU. subió 3 %. Revise cómo calcular el costo por unidad y decidir qué mercancía adelantar a Miami. (published 2026-12-24)
 - [What the 60-Day Tariff Refund Order Means for Miami Importers](https://miamialliance3pl.com/blog/smaller-miami-importers-tariff-refund-deadline.html): Smaller Miami importers may gain access to tariff refunds. Learn what the court's 60-day deadline covers and how to plan your next inventory purchase. (published 2026-12-24)
@@ -83,7 +84,6 @@ Newest original articles from the Miami Alliance 3PL blog. Full index of every a
 - [Miami Importers Who Never Sued May Qualify for Tariff Refunds](https://miamialliance3pl.com/blog/ieepa-tariff-refunds-miami-importers.html): Miami importers who paid IEEPA tariffs may qualify for refunds without suing. Learn which entries to review with your broker before budgeting for new stock. (published 2026-12-22)
 - [O caso da GM e o custo de manter estoque de segurança em Miami](https://miamialliance3pl.com/blog/gm-custo-estoque-seguranca-miami.html): Segundo o site Supply Chain Brain, a GM reviu pedidos de estoque extra de peças da China. Veja como calcular a reserva e o espaço para paletes em Miami. (published 2026-12-21)
 - [Exportar chips desde Miami tras el voto del Senado de EE. UU.](https://miamialliance3pl.com/blog/exportacion-chips-miami-voto-senado.html): El Senado de EE. UU. aprobó un proyecto sobre exportación de chips. Qué revisar en los pedidos de electrónica que se despachan desde Miami. (published 2026-12-21)
-- [Before You Reorder, Check What Your Miami 3PL Can Ship](https://miamialliance3pl.com/blog/miami-3pl-inventory-visibility-before-reordering.html): A warehouse count can be accurate even when some goods are unavailable. Learn what to check with your Miami 3PL before placing a repeat order. (published 2026-12-21)
 
 <!-- latest-articles:end -->
 
