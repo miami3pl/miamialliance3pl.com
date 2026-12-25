@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-25 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 417
+Articles: 418
 
+- 2026-12-25 · [Entregas da Amazon em Nova York e os prazos de envio de Miami](https://miamialliance3pl.com/blog/caminhoes-amazon-nova-york-expedicao-miami.html): A Transport Topics relata queixas sobre caminhões da Amazon em Nova York. Veja como avaliar os prazos de expedição em Miami e de entrega ao cliente.
 - 2026-12-25 · [Cómo leer desde Miami el alza del 28 % en las importaciones de Houston](https://miamialliance3pl.com/blog/importaciones-houston-reposicion-inventario-miami.html): FreightWaves reportó un récord de noviembre en Houston. Cómo usar las ventas por producto y los pedidos pendientes para planear la reposición en Miami.
 - 2026-12-25 · [What the U.S.-China Trade Truce Extension Means for Miami Buyers](https://miamialliance3pl.com/blog/us-china-trade-truce-miami-inventory-planning.html): The U.S.-China trade truce now runs to July 10. Miami importers can use supplier confirmations and warehouse counts to plan for partial shipments.
 - 2026-12-24 · [Temu alcança a Amazon em pesquisa de e-commerce internacional](https://miamialliance3pl.com/blog/temu-amazon-compras-internacionais-estoque-miami.html): Temu e Amazon empataram em participação nas compras internacionais pesquisadas. Veja como avaliar custos de envio e estoque em Miami para vender nos EUA.
