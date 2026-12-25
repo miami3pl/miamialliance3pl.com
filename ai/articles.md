@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-25 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 416
+Articles: 417
 
+- 2026-12-25 · [Cómo leer desde Miami el alza del 28 % en las importaciones de Houston](https://miamialliance3pl.com/blog/importaciones-houston-reposicion-inventario-miami.html): FreightWaves reportó un récord de noviembre en Houston. Cómo usar las ventas por producto y los pedidos pendientes para planear la reposición en Miami.
 - 2026-12-25 · [What the U.S.-China Trade Truce Extension Means for Miami Buyers](https://miamialliance3pl.com/blog/us-china-trade-truce-miami-inventory-planning.html): The U.S.-China trade truce now runs to July 10. Miami importers can use supplier confirmations and warehouse counts to plan for partial shipments.
 - 2026-12-24 · [Temu alcança a Amazon em pesquisa de e-commerce internacional](https://miamialliance3pl.com/blog/temu-amazon-compras-internacionais-estoque-miami.html): Temu e Amazon empataram em participação nas compras internacionais pesquisadas. Veja como avaliar custos de envio e estoque em Miami para vender nos EUA.
 - 2026-12-24 · [Cómo presupuestar en Miami tras el alza del flete desde Asia](https://miamialliance3pl.com/blog/alza-flete-asia-presupuesto-importadores-miami.html): El flete de Asia a la costa este de EE. UU. subió 3 %. Revise cómo calcular el costo por unidad y decidir qué mercancía adelantar a Miami.
