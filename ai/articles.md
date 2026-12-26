@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-26 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 419
+Articles: 420
 
+- 2026-12-26 · [El fallo sobre repartidores en Nueva York y los envíos desde Miami](https://miamialliance3pl.com/blog/fallo-repartidores-nueva-york-envios-desde-miami.html): Una jueza frenó la ley de Nueva York sobre desactivación de repartidores. Qué conviene revisar antes de ajustar los plazos de entrega desde Miami.
 - 2026-12-26 · [Why LTL Freight Quotes Can Change for the Same Miami Shipment](https://miamialliance3pl.com/blog/miami-ltl-freight-quotes-pallet-costs.html): Compare LTL freight quotes from Miami by checking packed pallet dimensions, delivery fees and route capacity before you budget for repeat orders.
 - 2026-12-25 · [Entregas da Amazon em Nova York e os prazos de envio de Miami](https://miamialliance3pl.com/blog/caminhoes-amazon-nova-york-expedicao-miami.html): A Transport Topics relata queixas sobre caminhões da Amazon em Nova York. Veja como avaliar os prazos de expedição em Miami e de entrega ao cliente.
 - 2026-12-25 · [Cómo leer desde Miami el alza del 28 % en las importaciones de Houston](https://miamialliance3pl.com/blog/importaciones-houston-reposicion-inventario-miami.html): FreightWaves reportó un récord de noviembre en Houston. Cómo usar las ventas por producto y los pedidos pendientes para planear la reposición en Miami.
