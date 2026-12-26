@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-26 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 420
+Articles: 421
 
+- 2026-12-26 · [Amazon contrata a Zipline para ampliar entregas por drone nos EUA](https://miamialliance3pl.com/blog/drones-amazon-zipline-estoque-local-miami.html): A Amazon escolheu a Zipline para fazer entregas por drone a partir de 2027. Veja como planejar o estoque em Miami para pedidos FBA e FBM.
 - 2026-12-26 · [El fallo sobre repartidores en Nueva York y los envíos desde Miami](https://miamialliance3pl.com/blog/fallo-repartidores-nueva-york-envios-desde-miami.html): Una jueza frenó la ley de Nueva York sobre desactivación de repartidores. Qué conviene revisar antes de ajustar los plazos de entrega desde Miami.
 - 2026-12-26 · [Why LTL Freight Quotes Can Change for the Same Miami Shipment](https://miamialliance3pl.com/blog/miami-ltl-freight-quotes-pallet-costs.html): Compare LTL freight quotes from Miami by checking packed pallet dimensions, delivery fees and route capacity before you budget for repeat orders.
 - 2026-12-25 · [Entregas da Amazon em Nova York e os prazos de envio de Miami](https://miamialliance3pl.com/blog/caminhoes-amazon-nova-york-expedicao-miami.html): A Transport Topics relata queixas sobre caminhões da Amazon em Nova York. Veja como avaliar os prazos de expedição em Miami e de entrega ao cliente.
