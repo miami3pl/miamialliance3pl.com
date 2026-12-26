@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-25 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-26 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 418
+Articles: 419
 
+- 2026-12-26 · [Why LTL Freight Quotes Can Change for the Same Miami Shipment](https://miamialliance3pl.com/blog/miami-ltl-freight-quotes-pallet-costs.html): Compare LTL freight quotes from Miami by checking packed pallet dimensions, delivery fees and route capacity before you budget for repeat orders.
 - 2026-12-25 · [Entregas da Amazon em Nova York e os prazos de envio de Miami](https://miamialliance3pl.com/blog/caminhoes-amazon-nova-york-expedicao-miami.html): A Transport Topics relata queixas sobre caminhões da Amazon em Nova York. Veja como avaliar os prazos de expedição em Miami e de entrega ao cliente.
 - 2026-12-25 · [Cómo leer desde Miami el alza del 28 % en las importaciones de Houston](https://miamialliance3pl.com/blog/importaciones-houston-reposicion-inventario-miami.html): FreightWaves reportó un récord de noviembre en Houston. Cómo usar las ventas por producto y los pedidos pendientes para planear la reposición en Miami.
 - 2026-12-25 · [What the U.S.-China Trade Truce Extension Means for Miami Buyers](https://miamialliance3pl.com/blog/us-china-trade-truce-miami-inventory-planning.html): The U.S.-China trade truce now runs to July 10. Miami importers can use supplier confirmations and warehouse counts to plan for partial shipments.
