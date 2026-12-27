@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-27 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 423
+Articles: 424
 
+- 2026-12-27 · [Como revisar os envios de Miami após a saída da UniUni dos EUA](https://miamialliance3pl.com/blog/saida-uniuni-eua-envios-miami.html): A UniUni deixou mais de 1 milhão de encomendas paradas nos EUA. Veja como conferir as coletas em Miami e decidir quando reenviar um pedido.
 - 2026-12-27 · [El gasto en línea subió un 9,8 % en EE. UU. antes de Navidad](https://miamialliance3pl.com/blog/gasto-navideno-en-linea-despachos-desde-miami.html): El gasto en línea en EE. UU. creció un 9,8 % según Visa. Cómo comparar ventas, pedidos y unidades para planificar la reposición de inventario en Miami.
 - 2026-12-27 · [What Miami Importers Can Learn From a Dominican Diesel Seizure](https://miamialliance3pl.com/blog/dominican-diesel-seizure-miami-container-seal-checks.html): After the Dominican Republic reported seizing Cuba-bound diesel, Miami importers can use this checklist to compare seal numbers and plan warehouse receiving.
 - 2026-12-26 · [Amazon contrata a Zipline para ampliar entregas por drone nos EUA](https://miamialliance3pl.com/blog/drones-amazon-zipline-estoque-local-miami.html): A Amazon escolheu a Zipline para fazer entregas por drone a partir de 2027. Veja como planejar o estoque em Miami para pedidos FBA e FBM.
