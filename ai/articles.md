@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-27 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 422
+Articles: 423
 
+- 2026-12-27 · [El gasto en línea subió un 9,8 % en EE. UU. antes de Navidad](https://miamialliance3pl.com/blog/gasto-navideno-en-linea-despachos-desde-miami.html): El gasto en línea en EE. UU. creció un 9,8 % según Visa. Cómo comparar ventas, pedidos y unidades para planificar la reposición de inventario en Miami.
 - 2026-12-27 · [What Miami Importers Can Learn From a Dominican Diesel Seizure](https://miamialliance3pl.com/blog/dominican-diesel-seizure-miami-container-seal-checks.html): After the Dominican Republic reported seizing Cuba-bound diesel, Miami importers can use this checklist to compare seal numbers and plan warehouse receiving.
 - 2026-12-26 · [Amazon contrata a Zipline para ampliar entregas por drone nos EUA](https://miamialliance3pl.com/blog/drones-amazon-zipline-estoque-local-miami.html): A Amazon escolheu a Zipline para fazer entregas por drone a partir de 2027. Veja como planejar o estoque em Miami para pedidos FBA e FBM.
 - 2026-12-26 · [El fallo sobre repartidores en Nueva York y los envíos desde Miami](https://miamialliance3pl.com/blog/fallo-repartidores-nueva-york-envios-desde-miami.html): Una jueza frenó la ley de Nueva York sobre desactivación de repartidores. Qué conviene revisar antes de ajustar los plazos de entrega desde Miami.
