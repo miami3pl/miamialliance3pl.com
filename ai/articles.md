@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-26 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-27 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 421
+Articles: 422
 
+- 2026-12-27 · [What Miami Importers Can Learn From a Dominican Diesel Seizure](https://miamialliance3pl.com/blog/dominican-diesel-seizure-miami-container-seal-checks.html): After the Dominican Republic reported seizing Cuba-bound diesel, Miami importers can use this checklist to compare seal numbers and plan warehouse receiving.
 - 2026-12-26 · [Amazon contrata a Zipline para ampliar entregas por drone nos EUA](https://miamialliance3pl.com/blog/drones-amazon-zipline-estoque-local-miami.html): A Amazon escolheu a Zipline para fazer entregas por drone a partir de 2027. Veja como planejar o estoque em Miami para pedidos FBA e FBM.
 - 2026-12-26 · [El fallo sobre repartidores en Nueva York y los envíos desde Miami](https://miamialliance3pl.com/blog/fallo-repartidores-nueva-york-envios-desde-miami.html): Una jueza frenó la ley de Nueva York sobre desactivación de repartidores. Qué conviene revisar antes de ajustar los plazos de entrega desde Miami.
 - 2026-12-26 · [Why LTL Freight Quotes Can Change for the Same Miami Shipment](https://miamialliance3pl.com/blog/miami-ltl-freight-quotes-pallet-costs.html): Compare LTL freight quotes from Miami by checking packed pallet dimensions, delivery fees and route capacity before you budget for repeat orders.

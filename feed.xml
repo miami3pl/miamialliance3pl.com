@@ -6,8 +6,17 @@
     <atom:link href="https://miamialliance3pl.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and logistics news from Miami Alliance 3PL, a 3PL warehouse in Medley, Florida: 3PL services in Miami, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America trade.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:00:00 -0500</lastBuildDate>
     <generator>admin/site_index.py</generator>
+    <item>
+      <title>What Miami Importers Can Learn From a Dominican Diesel Seizure</title>
+      <link>https://miamialliance3pl.com/blog/dominican-diesel-seizure-miami-container-seal-checks.html</link>
+      <guid isPermaLink="true">https://miamialliance3pl.com/blog/dominican-diesel-seizure-miami-container-seal-checks.html</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 -0500</pubDate>
+      <dc:creator>Miami Alliance 3PL</dc:creator>
+      <category>Freight</category>
+      <description>After the Dominican Republic reported seizing Cuba-bound diesel, Miami importers can use this checklist to compare seal numbers and plan warehouse receiving.</description>
+    </item>
     <item>
       <title>Amazon contrata a Zipline para ampliar entregas por drone nos EUA</title>
       <link>https://miamialliance3pl.com/blog/drones-amazon-zipline-estoque-local-miami.html</link>
@@ -448,15 +457,6 @@
       <dc:creator>Miami Alliance 3PL</dc:creator>
       <category>Portos e comércio</category>
       <description>Importações de contêineres dos EUA batem recorde em outubro, segundo a NRF. Veja o que isso significa para quem usa serviços de 3PL em Miami.</description>
-    </item>
-    <item>
-      <title>CBP lanza verificación biométrica de salida: claves para su 3PL en Miami</title>
-      <link>https://miamialliance3pl.com/blog/cbp-verificacion-biometrica-salida-cabotaje-3pl-miami.html</link>
-      <guid isPermaLink="true">https://miamialliance3pl.com/blog/cbp-verificacion-biometrica-salida-cabotaje-3pl-miami.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 -0500</pubDate>
-      <dc:creator>Miami Alliance 3PL</dc:creator>
-      <category>Carga</category>
-      <description>Transport Topics informa que CBP sumó una función biométrica de salida en CBP Link. Qué implica el cabotaje para importadores y usuarios de 3PL en Miami.</description>
     </item>
   </channel>
 </rss>
