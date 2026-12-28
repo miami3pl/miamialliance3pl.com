@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-27 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-28 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 424
+Articles: 425
 
+- 2026-12-28 · [How to Set Shipment Rerouting Rules With Your Miami 3PL](https://miamialliance3pl.com/blog/miami-3pl-shipment-rerouting-approval-rules.html): Learn how to set approval rules for inventory moves, extra freight costs and delivery changes when working with a third-party logistics warehouse in Miami.
 - 2026-12-27 · [Como revisar os envios de Miami após a saída da UniUni dos EUA](https://miamialliance3pl.com/blog/saida-uniuni-eua-envios-miami.html): A UniUni deixou mais de 1 milhão de encomendas paradas nos EUA. Veja como conferir as coletas em Miami e decidir quando reenviar um pedido.
 - 2026-12-27 · [El gasto en línea subió un 9,8 % en EE. UU. antes de Navidad](https://miamialliance3pl.com/blog/gasto-navideno-en-linea-despachos-desde-miami.html): El gasto en línea en EE. UU. creció un 9,8 % según Visa. Cómo comparar ventas, pedidos y unidades para planificar la reposición de inventario en Miami.
 - 2026-12-27 · [What Miami Importers Can Learn From a Dominican Diesel Seizure](https://miamialliance3pl.com/blog/dominican-diesel-seizure-miami-container-seal-checks.html): After the Dominican Republic reported seizing Cuba-bound diesel, Miami importers can use this checklist to compare seal numbers and plan warehouse receiving.

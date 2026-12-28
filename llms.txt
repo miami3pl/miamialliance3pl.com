@@ -72,6 +72,7 @@ Miami Alliance 3PL provides 3PL services in Miami from its warehouse at 8780 NW 
 
 Newest original articles from the Miami Alliance 3PL blog. Full index of every article: [https://miamialliance3pl.com/ai/articles.md](https://miamialliance3pl.com/ai/articles.md). RSS: [https://miamialliance3pl.com/feed.xml](https://miamialliance3pl.com/feed.xml).
 
+- [How to Set Shipment Rerouting Rules With Your Miami 3PL](https://miamialliance3pl.com/blog/miami-3pl-shipment-rerouting-approval-rules.html): Learn how to set approval rules for inventory moves, extra freight costs and delivery changes when working with a third-party logistics warehouse in Miami. (published 2026-12-28)
 - [Como revisar os envios de Miami após a saída da UniUni dos EUA](https://miamialliance3pl.com/blog/saida-uniuni-eua-envios-miami.html): A UniUni deixou mais de 1 milhão de encomendas paradas nos EUA. Veja como conferir as coletas em Miami e decidir quando reenviar um pedido. (published 2026-12-27)
 - [El gasto en línea subió un 9,8 % en EE. UU. antes de Navidad](https://miamialliance3pl.com/blog/gasto-navideno-en-linea-despachos-desde-miami.html): El gasto en línea en EE. UU. creció un 9,8 % según Visa. Cómo comparar ventas, pedidos y unidades para planificar la reposición de inventario en Miami. (published 2026-12-27)
 - [What Miami Importers Can Learn From a Dominican Diesel Seizure](https://miamialliance3pl.com/blog/dominican-diesel-seizure-miami-container-seal-checks.html): After the Dominican Republic reported seizing Cuba-bound diesel, Miami importers can use this checklist to compare seal numbers and plan warehouse receiving. (published 2026-12-27)
@@ -83,7 +84,6 @@ Newest original articles from the Miami Alliance 3PL blog. Full index of every a
 - [What the U.S.-China Trade Truce Extension Means for Miami Buyers](https://miamialliance3pl.com/blog/us-china-trade-truce-miami-inventory-planning.html): The U.S.-China trade truce now runs to July 10. Miami importers can use supplier confirmations and warehouse counts to plan for partial shipments. (published 2026-12-25)
 - [Temu alcança a Amazon em pesquisa de e-commerce internacional](https://miamialliance3pl.com/blog/temu-amazon-compras-internacionais-estoque-miami.html): Temu e Amazon empataram em participação nas compras internacionais pesquisadas. Veja como avaliar custos de envio e estoque em Miami para vender nos EUA. (published 2026-12-24)
 - [Cómo presupuestar en Miami tras el alza del flete desde Asia](https://miamialliance3pl.com/blog/alza-flete-asia-presupuesto-importadores-miami.html): El flete de Asia a la costa este de EE. UU. subió 3 %. Revise cómo calcular el costo por unidad y decidir qué mercancía adelantar a Miami. (published 2026-12-24)
-- [What the 60-Day Tariff Refund Order Means for Miami Importers](https://miamialliance3pl.com/blog/smaller-miami-importers-tariff-refund-deadline.html): Smaller Miami importers may gain access to tariff refunds. Learn what the court's 60-day deadline covers and how to plan your next inventory purchase. (published 2026-12-24)
 
 <!-- latest-articles:end -->
 
