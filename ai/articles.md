@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-29 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 428
+Articles: 429
 
+- 2026-12-29 · [El presunto robo de carga a Amazon y los despachos en Miami](https://miamialliance3pl.com/blog/robo-carga-amazon-control-despachos-miami.html): FreightWaves informó sobre el presunto robo de un remolque de Amazon en California. Qué conviene verificar antes de autorizar un retiro de carga en Miami.
 - 2026-12-29 · [What Evans’ Mexico Expansion Means for Miami Importers](https://miamialliance3pl.com/blog/evans-mexico-expansion-miami-importers.html): FreightWaves reported 837% revenue growth at Evans Transportation’s Mexico division. Here’s how Miami importers can plan for a new supplier.
 - 2026-12-28 · [Amazon abre catálogo ao Instinct para buscas por mensagem nos EUA](https://miamialliance3pl.com/blog/amazon-instinct-busca-mensagens-estoque-miami.html): Nos EUA, o Instinct já recomenda produtos da Amazon por mensagem. Veja como conferir kits, estoque e pedidos com seu operador logístico em Miami.
 - 2026-12-28 · [Robo de carga con el conductor a bordo y lecciones para Miami](https://miamialliance3pl.com/blog/robo-carga-conductor-bordo-entregas-miami.html): FreightWaves detalla un caso de robo de electrónicos con conductores a bordo. Qué revisar con su 3PL en Miami al recibir y despachar mercancía.
