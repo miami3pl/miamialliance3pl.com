@@ -6,8 +6,17 @@
     <atom:link href="https://miamialliance3pl.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides and logistics news from Miami Alliance 3PL, a 3PL warehouse in Medley, Florida: 3PL services in Miami, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America trade.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:00:00 -0500</lastBuildDate>
     <generator>admin/site_index.py</generator>
+    <item>
+      <title>What Evans’ Mexico Expansion Means for Miami Importers</title>
+      <link>https://miamialliance3pl.com/blog/evans-mexico-expansion-miami-importers.html</link>
+      <guid isPermaLink="true">https://miamialliance3pl.com/blog/evans-mexico-expansion-miami-importers.html</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0500</pubDate>
+      <dc:creator>Miami Alliance 3PL</dc:creator>
+      <category>Supply Chain</category>
+      <description>FreightWaves reported 837% revenue growth at Evans Transportation’s Mexico division. Here’s how Miami importers can plan for a new supplier.</description>
+    </item>
     <item>
       <title>Amazon abre catálogo ao Instinct para buscas por mensagem nos EUA</title>
       <link>https://miamialliance3pl.com/blog/amazon-instinct-busca-mensagens-estoque-miami.html</link>
@@ -448,15 +457,6 @@
       <dc:creator>Miami Alliance 3PL</dc:creator>
       <category>Carga</category>
       <description>A demanda é a maior ameaça ao frete aéreo Ásia-Europa em 2027, diz o The Loadstar. Veja o que isso ensina a quem usa serviços de 3PL em Miami.</description>
-    </item>
-    <item>
-      <title>East Coast Warehouse llega a 14 almacenes: claves para su 3PL en Miami</title>
-      <link>https://miamialliance3pl.com/blog/east-coast-warehouse-compra-p-judge-claves-3pl-miami.html</link>
-      <guid isPermaLink="true">https://miamialliance3pl.com/blog/east-coast-warehouse-compra-p-judge-claves-3pl-miami.html</guid>
-      <pubDate>Sat, 12 Dec 2026 08:00:00 -0500</pubDate>
-      <dc:creator>Miami Alliance 3PL</dc:creator>
-      <category>Almacenamiento</category>
-      <description>East Coast Warehouse compró activos de P. Judge y llega a 14 almacenes. Qué significa para importadores y vendedores que usan servicios 3PL en Miami.</description>
     </item>
   </channel>
 </rss>
