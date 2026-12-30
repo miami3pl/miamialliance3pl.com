@@ -72,6 +72,7 @@ Miami Alliance 3PL provides 3PL services in Miami from its warehouse at 8780 NW 
 
 Newest original articles from the Miami Alliance 3PL blog. Full index of every article: [https://miamialliance3pl.com/ai/articles.md](https://miamialliance3pl.com/ai/articles.md). RSS: [https://miamialliance3pl.com/feed.xml](https://miamialliance3pl.com/feed.xml).
 
+- [Rising Asia–U.S. Container Rates and Miami Inventory Planning](https://miamialliance3pl.com/blog/asia-container-rates-miami-inventory-planning.html): FreightWaves reports higher Asia–U.S. container rates. Miami importers can compare arrival dates, pallet space and order deadlines before shipping early. (published 2026-12-30)
 - [Energia e emissões na escolha de um armazém em Miami](https://miamialliance3pl.com/blog/energia-emissoes-escolha-armazem-miami.html): Ao contratar um 3PL em Miami, saiba como avaliar os dados de consumo de energia, o uso do espaço e as emissões ligadas à construção do galpão. (published 2026-12-29)
 - [El presunto robo de carga a Amazon y los despachos en Miami](https://miamialliance3pl.com/blog/robo-carga-amazon-control-despachos-miami.html): FreightWaves informó sobre el presunto robo de un remolque de Amazon en California. Qué conviene verificar antes de autorizar un retiro de carga en Miami. (published 2026-12-29)
 - [What Evans’ Mexico Expansion Means for Miami Importers](https://miamialliance3pl.com/blog/evans-mexico-expansion-miami-importers.html): FreightWaves reported 837% revenue growth at Evans Transportation’s Mexico division. Here’s how Miami importers can plan for a new supplier. (published 2026-12-29)
@@ -83,7 +84,6 @@ Newest original articles from the Miami Alliance 3PL blog. Full index of every a
 - [What Miami Importers Can Learn From a Dominican Diesel Seizure](https://miamialliance3pl.com/blog/dominican-diesel-seizure-miami-container-seal-checks.html): After the Dominican Republic reported seizing Cuba-bound diesel, Miami importers can use this checklist to compare seal numbers and plan warehouse receiving. (published 2026-12-27)
 - [Amazon contrata a Zipline para ampliar entregas por drone nos EUA](https://miamialliance3pl.com/blog/drones-amazon-zipline-estoque-local-miami.html): A Amazon escolheu a Zipline para fazer entregas por drone a partir de 2027. Veja como planejar o estoque em Miami para pedidos FBA e FBM. (published 2026-12-26)
 - [El fallo sobre repartidores en Nueva York y los envíos desde Miami](https://miamialliance3pl.com/blog/fallo-repartidores-nueva-york-envios-desde-miami.html): Una jueza frenó la ley de Nueva York sobre desactivación de repartidores. Qué conviene revisar antes de ajustar los plazos de entrega desde Miami. (published 2026-12-26)
-- [Why LTL Freight Quotes Can Change for the Same Miami Shipment](https://miamialliance3pl.com/blog/miami-ltl-freight-quotes-pallet-costs.html): Compare LTL freight quotes from Miami by checking packed pallet dimensions, delivery fees and route capacity before you budget for repeat orders. (published 2026-12-26)
 
 <!-- latest-articles:end -->
 

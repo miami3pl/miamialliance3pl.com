@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-29 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2026-12-30 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 430
+Articles: 431
 
+- 2026-12-30 · [Rising Asia–U.S. Container Rates and Miami Inventory Planning](https://miamialliance3pl.com/blog/asia-container-rates-miami-inventory-planning.html): FreightWaves reports higher Asia–U.S. container rates. Miami importers can compare arrival dates, pallet space and order deadlines before shipping early.
 - 2026-12-29 · [Energia e emissões na escolha de um armazém em Miami](https://miamialliance3pl.com/blog/energia-emissoes-escolha-armazem-miami.html): Ao contratar um 3PL em Miami, saiba como avaliar os dados de consumo de energia, o uso do espaço e as emissões ligadas à construção do galpão.
 - 2026-12-29 · [El presunto robo de carga a Amazon y los despachos en Miami](https://miamialliance3pl.com/blog/robo-carga-amazon-control-despachos-miami.html): FreightWaves informó sobre el presunto robo de un remolque de Amazon en California. Qué conviene verificar antes de autorizar un retiro de carga en Miami.
 - 2026-12-29 · [What Evans’ Mexico Expansion Means for Miami Importers](https://miamialliance3pl.com/blog/evans-mexico-expansion-miami-importers.html): FreightWaves reported 837% revenue growth at Evans Transportation’s Mexico division. Here’s how Miami importers can plan for a new supplier.
