@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-30 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 432
+Articles: 433
 
+- 2026-12-30 · [Caso UPS e UniUni mostra o que avaliar antes de reenviar de Miami](https://miamialliance3pl.com/blog/ups-uniuni-reenvio-encomendas-miami.html): Após ordem judicial para a UPS recuperar encomendas na UniUni, veja como decidir quais pedidos reenviar de Miami e como lidar com possíveis duplicidades.
 - 2026-12-30 · [Cómo evaluar el riesgo arancelario al reponer inventario en Miami](https://miamialliance3pl.com/blog/riesgo-arancelario-compras-reposicion-inventario-miami.html): Compare proveedores, revise contratos y evalúe cuánto capital destinar al inventario en Miami ante la incertidumbre sobre los aranceles en 2027.
 - 2026-12-30 · [Rising Asia–U.S. Container Rates and Miami Inventory Planning](https://miamialliance3pl.com/blog/asia-container-rates-miami-inventory-planning.html): FreightWaves reports higher Asia–U.S. container rates. Miami importers can compare arrival dates, pallet space and order deadlines before shipping early.
 - 2026-12-29 · [Energia e emissões na escolha de um armazém em Miami](https://miamialliance3pl.com/blog/energia-emissoes-escolha-armazem-miami.html): Ao contratar um 3PL em Miami, saiba como avaliar os dados de consumo de energia, o uso do espaço e as emissões ligadas à construção do galpão.

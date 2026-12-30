@@ -72,6 +72,7 @@ Miami Alliance 3PL provides 3PL services in Miami from its warehouse at 8780 NW 
 
 Newest original articles from the Miami Alliance 3PL blog. Full index of every article: [https://miamialliance3pl.com/ai/articles.md](https://miamialliance3pl.com/ai/articles.md). RSS: [https://miamialliance3pl.com/feed.xml](https://miamialliance3pl.com/feed.xml).
 
+- [Caso UPS e UniUni mostra o que avaliar antes de reenviar de Miami](https://miamialliance3pl.com/blog/ups-uniuni-reenvio-encomendas-miami.html): Após ordem judicial para a UPS recuperar encomendas na UniUni, veja como decidir quais pedidos reenviar de Miami e como lidar com possíveis duplicidades. (published 2026-12-30)
 - [Cómo evaluar el riesgo arancelario al reponer inventario en Miami](https://miamialliance3pl.com/blog/riesgo-arancelario-compras-reposicion-inventario-miami.html): Compare proveedores, revise contratos y evalúe cuánto capital destinar al inventario en Miami ante la incertidumbre sobre los aranceles en 2027. (published 2026-12-30)
 - [Rising Asia–U.S. Container Rates and Miami Inventory Planning](https://miamialliance3pl.com/blog/asia-container-rates-miami-inventory-planning.html): FreightWaves reports higher Asia–U.S. container rates. Miami importers can compare arrival dates, pallet space and order deadlines before shipping early. (published 2026-12-30)
 - [Energia e emissões na escolha de um armazém em Miami](https://miamialliance3pl.com/blog/energia-emissoes-escolha-armazem-miami.html): Ao contratar um 3PL em Miami, saiba como avaliar os dados de consumo de energia, o uso do espaço e as emissões ligadas à construção do galpão. (published 2026-12-29)
@@ -83,7 +84,6 @@ Newest original articles from the Miami Alliance 3PL blog. Full index of every a
 - [Como revisar os envios de Miami após a saída da UniUni dos EUA](https://miamialliance3pl.com/blog/saida-uniuni-eua-envios-miami.html): A UniUni deixou mais de 1 milhão de encomendas paradas nos EUA. Veja como conferir as coletas em Miami e decidir quando reenviar um pedido. (published 2026-12-27)
 - [El gasto en línea subió un 9,8 % en EE. UU. antes de Navidad](https://miamialliance3pl.com/blog/gasto-navideno-en-linea-despachos-desde-miami.html): El gasto en línea en EE. UU. creció un 9,8 % según Visa. Cómo comparar ventas, pedidos y unidades para planificar la reposición de inventario en Miami. (published 2026-12-27)
 - [What Miami Importers Can Learn From a Dominican Diesel Seizure](https://miamialliance3pl.com/blog/dominican-diesel-seizure-miami-container-seal-checks.html): After the Dominican Republic reported seizing Cuba-bound diesel, Miami importers can use this checklist to compare seal numbers and plan warehouse receiving. (published 2026-12-27)
-- [Amazon contrata a Zipline para ampliar entregas por drone nos EUA](https://miamialliance3pl.com/blog/drones-amazon-zipline-estoque-local-miami.html): A Amazon escolheu a Zipline para fazer entregas por drone a partir de 2027. Veja como planejar o estoque em Miami para pedidos FBA e FBM. (published 2026-12-26)
 
 <!-- latest-articles:end -->
 
