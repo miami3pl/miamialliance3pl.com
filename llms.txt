@@ -72,6 +72,7 @@ Miami Alliance 3PL provides 3PL services in Miami from its warehouse at 8780 NW 
 
 Newest original articles from the Miami Alliance 3PL blog. Full index of every article: [https://miamialliance3pl.com/ai/articles.md](https://miamialliance3pl.com/ai/articles.md). RSS: [https://miamialliance3pl.com/feed.xml](https://miamialliance3pl.com/feed.xml).
 
+- [Cómo poner a prueba el software de su 3PL en Miami](https://miamialliance3pl.com/blog/evaluar-software-almacen-operador-logistico-miami.html): Aprenda a evaluar cómo responde su 3PL en Miami cuando cambia un pedido, quién autoriza la reasignación de inventario y qué efectos tiene en los despachos. (published 2026-12-31)
 - [What a Panama Terminal’s 3 Million TEUs Mean for Miami Importers](https://miamialliance3pl.com/blog/panama-terminal-record-miami-importers-receiving.html): FreightWaves reports a record at Panama’s Manzanillo terminal. See how to plan Miami receiving for a container split between wholesale and online orders. (published 2026-12-31)
 - [Caso UPS e UniUni mostra o que avaliar antes de reenviar de Miami](https://miamialliance3pl.com/blog/ups-uniuni-reenvio-encomendas-miami.html): Após ordem judicial para a UPS recuperar encomendas na UniUni, veja como decidir quais pedidos reenviar de Miami e como lidar com possíveis duplicidades. (published 2026-12-30)
 - [Cómo evaluar el riesgo arancelario al reponer inventario en Miami](https://miamialliance3pl.com/blog/riesgo-arancelario-compras-reposicion-inventario-miami.html): Compare proveedores, revise contratos y evalúe cuánto capital destinar al inventario en Miami ante la incertidumbre sobre los aranceles en 2027. (published 2026-12-30)
@@ -83,7 +84,6 @@ Newest original articles from the Miami Alliance 3PL blog. Full index of every a
 - [Robo de carga con el conductor a bordo y lecciones para Miami](https://miamialliance3pl.com/blog/robo-carga-conductor-bordo-entregas-miami.html): FreightWaves detalla un caso de robo de electrónicos con conductores a bordo. Qué revisar con su 3PL en Miami al recibir y despachar mercancía. (published 2026-12-28)
 - [How to Set Shipment Rerouting Rules With Your Miami 3PL](https://miamialliance3pl.com/blog/miami-3pl-shipment-rerouting-approval-rules.html): Learn how to set approval rules for inventory moves, extra freight costs and delivery changes when working with a third-party logistics warehouse in Miami. (published 2026-12-28)
 - [Como revisar os envios de Miami após a saída da UniUni dos EUA](https://miamialliance3pl.com/blog/saida-uniuni-eua-envios-miami.html): A UniUni deixou mais de 1 milhão de encomendas paradas nos EUA. Veja como conferir as coletas em Miami e decidir quando reenviar um pedido. (published 2026-12-27)
-- [El gasto en línea subió un 9,8 % en EE. UU. antes de Navidad](https://miamialliance3pl.com/blog/gasto-navideno-en-linea-despachos-desde-miami.html): El gasto en línea en EE. UU. creció un 9,8 % según Visa. Cómo comparar ventas, pedidos y unidades para planificar la reposición de inventario en Miami. (published 2026-12-27)
 
 <!-- latest-articles:end -->
 

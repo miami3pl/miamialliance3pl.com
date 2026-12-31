@@ -4,8 +4,9 @@
 
 Generated from blog/*.html on 2026-12-31 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 434
+Articles: 435
 
+- 2026-12-31 · [Cómo poner a prueba el software de su 3PL en Miami](https://miamialliance3pl.com/blog/evaluar-software-almacen-operador-logistico-miami.html): Aprenda a evaluar cómo responde su 3PL en Miami cuando cambia un pedido, quién autoriza la reasignación de inventario y qué efectos tiene en los despachos.
 - 2026-12-31 · [What a Panama Terminal’s 3 Million TEUs Mean for Miami Importers](https://miamialliance3pl.com/blog/panama-terminal-record-miami-importers-receiving.html): FreightWaves reports a record at Panama’s Manzanillo terminal. See how to plan Miami receiving for a container split between wholesale and online orders.
 - 2026-12-30 · [Caso UPS e UniUni mostra o que avaliar antes de reenviar de Miami](https://miamialliance3pl.com/blog/ups-uniuni-reenvio-encomendas-miami.html): Após ordem judicial para a UPS recuperar encomendas na UniUni, veja como decidir quais pedidos reenviar de Miami e como lidar com possíveis duplicidades.
 - 2026-12-30 · [Cómo evaluar el riesgo arancelario al reponer inventario en Miami](https://miamialliance3pl.com/blog/riesgo-arancelario-compras-reposicion-inventario-miami.html): Compare proveedores, revise contratos y evalúe cuánto capital destinar al inventario en Miami ante la incertidumbre sobre los aranceles en 2027.
