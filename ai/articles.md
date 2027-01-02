@@ -2,10 +2,11 @@
 
 > Every original article on the Miami Alliance 3PL blog, newest first. Miami Alliance 3PL is a third-party logistics (3PL) warehouse at 8780 NW 100th ST, Medley, FL 33178 offering 3PL services in Miami: warehousing, ecommerce fulfillment, Amazon FBA prep, wholesale distribution and Latin America logistics.
 
-Generated from blog/*.html on 2026-12-31 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
+Generated from blog/*.html on 2027-01-02 by admin/site_index.py. RSS feed: https://miamialliance3pl.com/feed.xml
 
-Articles: 436
+Articles: 437
 
+- 2027-01-02 · [What Brazil’s Footwear Slump in Argentina Means for Miami Buyers](https://miamialliance3pl.com/blog/brazil-argentina-footwear-miami-inventory-planning.html): Brazilian footwear sales to Argentina fell 50.5% in dollar terms. Learn how Miami distributors can review purchase orders, stock levels and warehouse space.
 - 2026-12-31 · [O que a rota Nairóbi–Liège da DHL ensina a quem importa por Miami](https://miamialliance3pl.com/blog/rota-dhl-nairobi-liege-planejamento-frete-miami.html): A DHL lançou um voo semanal entre Nairóbi e Liège. Veja como avaliar espaço, frequência e entrega no armazém ao planejar importações por Miami.
 - 2026-12-31 · [Cómo poner a prueba el software de su 3PL en Miami](https://miamialliance3pl.com/blog/evaluar-software-almacen-operador-logistico-miami.html): Aprenda a evaluar cómo responde su 3PL en Miami cuando cambia un pedido, quién autoriza la reasignación de inventario y qué efectos tiene en los despachos.
 - 2026-12-31 · [What a Panama Terminal’s 3 Million TEUs Mean for Miami Importers](https://miamialliance3pl.com/blog/panama-terminal-record-miami-importers-receiving.html): FreightWaves reports a record at Panama’s Manzanillo terminal. See how to plan Miami receiving for a container split between wholesale and online orders.
